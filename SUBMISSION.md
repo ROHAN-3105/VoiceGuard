@@ -4,7 +4,7 @@
 - **Institution** Pending
 - **Roll number** Pending
 - **GitHub repository** [ROHAN-3105/VoiceGuard](https://github.com/ROHAN-3105/VoiceGuard)
-- **Submission commit** Identified by the `yubi-problem-4-submission` Git tag and the full SHA in the external submission record.
+- **Submission commit** Identified by the `yubi-problem-4-final` Git tag and the full SHA in the external submission record.
 
 ## 1. Problem definition
 

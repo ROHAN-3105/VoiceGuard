@@ -6,6 +6,7 @@ OpenAI Codex assisted with repository implementation, test design, and documenta
 
 - Codex updated the submission metadata, Git exclusions and verification notes. The cold BuildKit measurement and the project owner's manual warm-environment build are reported separately. The synthetic stress trial remains an in-process Java measurement.
 - The submission uses a Git tag to identify the commit. The evaluator release workflow records the source SHA and immutable image digest in its run summary. The repository keeps the reproducible Compose source build available.
+- The first GitHub run stopped during Java setup because the Temurin catalog identifies build 21.0.9+10 as `21.0.9+10.0.LTS`. Codex corrected the release workflow pin to the catalog identifier. The Docker toolchain remains pinned to the original digest.
 
 ## 2026-12-06 — Phase 9 evaluator packaging and release preparation
 

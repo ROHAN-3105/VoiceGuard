@@ -11,7 +11,7 @@
 | 7 | React dashboard with API-backed evidence, policies, benchmark and review views | Complete, browser-verified |
 | 8 | Standalone Compose evaluator and full-stack deployment with Nginx | Complete, deployment verified |
 | 9 | Optimize evaluator packaging, verify preserved behavior and prepare an optional image release | Packaging verified, cold timing exceeds target |
-| 10 | Prepare GitHub submission metadata and freeze the authorized target commit | Submission identified by `yubi-problem-4-submission` |
+| 10 | Prepare GitHub submission metadata and freeze the authorized target commit | Submission identified by `yubi-problem-4-final` |
 
 ## Phase 1–2 verification
 
