@@ -62,6 +62,33 @@ docker run --pull=always --rm --network none --mount type=volume,source=voicegua
 
 Release `v0.1.0` was built from `1a24c6bbc9f14a73f972ae5ce24ddf151469aa7d` and verified with anonymous access. [Release evidence and provenance](docs/EVALUATION.md#published-evaluator-provenance)
 
+## Application Screenshots
+
+### Dashboard Overview
+![VoiceGuard Dashboard](docs/screenshots/Screenshot%20%282796%29.png)
+
+### Individual Call Audit
+Audit individual call transcripts and identify safety and compliance violations.
+
+![Individual Call Audit](docs/screenshots/individual-audit.png)
+
+### Batch Processing
+Process multiple call transcripts through bulk CSV or JSON uploads.
+
+![Batch Processing](docs/screenshots/batch-processing.png)
+
+### Human Review Workflow
+Inspect uncertain findings and record human review decisions.
+
+![Human Review](docs/screenshots/human-review.png)
+
+### Safety Policy Catalog
+View the eight configurable safety and compliance policies.
+
+![Safety Policies](docs/screenshots/safety-policies.png)
+
+---
+
 ## Contents
 
 - [Quick start](#quick-start) · [Problem and features](#problem-and-features) · [System architecture](#system-architecture) · [Technology stack](#technology-stack)
