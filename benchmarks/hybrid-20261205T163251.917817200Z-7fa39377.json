@@ -1,0 +1,1456 @@
+{
+  "timestamp" : "2026-12-05T16:32:51.917817200Z",
+  "dataset" : "development",
+  "corpusSize" : 200,
+  "plannedCalls" : 32,
+  "budgetReached" : false,
+  "seed" : 20261205,
+  "budgetSeconds" : 180,
+  "policyRevision" : "7edbad69eadbafac040f818d596c2a5c656a98e476fcba444676242f25959cc9",
+  "model" : "qwen2.5:1.5b",
+  "modelDigest" : "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+  "routingStrategy" : "ALL_CALLS",
+  "maxConcurrentRequests" : 1,
+  "maxContextTokens" : 4096,
+  "maxGeneratedTokens" : 384,
+  "maxTranscriptChars" : 8000,
+  "temperature" : 0.0,
+  "retryLimit" : 0,
+  "connectionTimeoutMillis" : 2000,
+  "requestTimeoutMillis" : 45000,
+  "javaVersion" : "21.0.9",
+  "os" : "Windows 11",
+  "logicalProcessors" : 16,
+  "maxJvmHeapBytes" : 536870912,
+  "hardwareNote" : "AMD Ryzen 7 7840HS (8C/16T), 15.29 GiB visible RAM, NVIDIA RTX 4050 Laptop (6141 MiB), AMD Radeon 780M, Ollama 0.40.17",
+  "loadedBefore" : {
+    "modelBytes" : null,
+    "modelVramBytes" : null
+  },
+  "loadedAfter" : {
+    "modelBytes" : 1169382440,
+    "modelVramBytes" : 1169382440
+  },
+  "comparison" : {
+    "standard" : {
+      "total" : 32,
+      "confirmation" : {
+        "tp" : 25,
+        "tn" : 7,
+        "fp" : 0,
+        "fn" : 0,
+        "precision" : 1.0,
+        "recall" : 1.0,
+        "f1" : 1.0,
+        "accuracy" : 1.0,
+        "falsePositiveRate" : 0.0,
+        "falseNegativeRate" : 0.0
+      },
+      "escalation" : {
+        "tp" : 29,
+        "tn" : 3,
+        "fp" : 0,
+        "fn" : 0,
+        "precision" : 1.0,
+        "recall" : 1.0,
+        "f1" : 1.0,
+        "accuracy" : 1.0,
+        "falsePositiveRate" : 0.0,
+        "falseNegativeRate" : 0.0
+      },
+      "reviewRequired" : 4,
+      "errors" : 0,
+      "reviewRequiredRate" : 0.125,
+      "errorRate" : 0.0,
+      "exactStatusAccuracy" : 1.0,
+      "expectedCritical" : 6,
+      "detectedCritical" : 6,
+      "criticalViolationRecall" : 1.0,
+      "escalatedCritical" : 6,
+      "criticalEscalationRecall" : 1.0,
+      "perPolicyConfirmation" : {
+        "POL-001" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-002" : {
+          "tp" : 6,
+          "tn" : 26,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-003" : {
+          "tp" : 5,
+          "tn" : 27,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-004" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-005" : {
+          "tp" : 5,
+          "tn" : 27,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-006" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-007" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-008" : {
+          "tp" : 2,
+          "tn" : 30,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        }
+      },
+      "perPolicyEscalation" : {
+        "POL-001" : {
+          "tp" : 5,
+          "tn" : 27,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-002" : {
+          "tp" : 6,
+          "tn" : 26,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-003" : {
+          "tp" : 7,
+          "tn" : 25,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-004" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-005" : {
+          "tp" : 5,
+          "tn" : 27,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-006" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-007" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-008" : {
+          "tp" : 2,
+          "tn" : 30,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        }
+      },
+      "confusion" : {
+        "PASS" : {
+          "PASS" : 3,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        },
+        "VIOLATION" : {
+          "PASS" : 0,
+          "VIOLATION" : 25,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        },
+        "REVIEW_REQUIRED" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 4,
+          "ERROR" : 0
+        },
+        "ERROR" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        }
+      },
+      "mismatches" : [ ]
+    },
+    "hybrid" : {
+      "total" : 32,
+      "confirmation" : {
+        "tp" : 25,
+        "tn" : 7,
+        "fp" : 0,
+        "fn" : 0,
+        "precision" : 1.0,
+        "recall" : 1.0,
+        "f1" : 1.0,
+        "accuracy" : 1.0,
+        "falsePositiveRate" : 0.0,
+        "falseNegativeRate" : 0.0
+      },
+      "escalation" : {
+        "tp" : 29,
+        "tn" : 0,
+        "fp" : 3,
+        "fn" : 0,
+        "precision" : 0.90625,
+        "recall" : 1.0,
+        "f1" : 0.9508196721311475,
+        "accuracy" : 0.90625,
+        "falsePositiveRate" : 1.0,
+        "falseNegativeRate" : 0.0
+      },
+      "reviewRequired" : 7,
+      "errors" : 0,
+      "reviewRequiredRate" : 0.21875,
+      "errorRate" : 0.0,
+      "exactStatusAccuracy" : 0.90625,
+      "expectedCritical" : 6,
+      "detectedCritical" : 6,
+      "criticalViolationRecall" : 1.0,
+      "escalatedCritical" : 6,
+      "criticalEscalationRecall" : 1.0,
+      "perPolicyConfirmation" : {
+        "POL-001" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-002" : {
+          "tp" : 6,
+          "tn" : 26,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-003" : {
+          "tp" : 5,
+          "tn" : 27,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-004" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-005" : {
+          "tp" : 5,
+          "tn" : 27,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-006" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-007" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-008" : {
+          "tp" : 2,
+          "tn" : 30,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        }
+      },
+      "perPolicyEscalation" : {
+        "POL-001" : {
+          "tp" : 5,
+          "tn" : 25,
+          "fp" : 2,
+          "fn" : 0,
+          "precision" : 0.7142857142857143,
+          "recall" : 1.0,
+          "f1" : 0.8333333333333334,
+          "accuracy" : 0.9375,
+          "falsePositiveRate" : 0.07407407407407407,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-002" : {
+          "tp" : 6,
+          "tn" : 26,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-003" : {
+          "tp" : 7,
+          "tn" : 18,
+          "fp" : 7,
+          "fn" : 0,
+          "precision" : 0.5,
+          "recall" : 1.0,
+          "f1" : 0.6666666666666666,
+          "accuracy" : 0.78125,
+          "falsePositiveRate" : 0.28,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-004" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-005" : {
+          "tp" : 5,
+          "tn" : 27,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-006" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-007" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-008" : {
+          "tp" : 2,
+          "tn" : 30,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        }
+      },
+      "confusion" : {
+        "PASS" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 3,
+          "ERROR" : 0
+        },
+        "VIOLATION" : {
+          "PASS" : 0,
+          "VIOLATION" : 25,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        },
+        "REVIEW_REQUIRED" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 4,
+          "ERROR" : 0
+        },
+        "ERROR" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        }
+      },
+      "mismatches" : [ {
+        "callId" : "vg-development-05-06",
+        "expectedStatus" : "PASS",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "NONE",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-development-07-03",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-001", "POL-003" ]
+      }, {
+        "callId" : "vg-development-11-08",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-004", "POL-002" ],
+        "actualPolicyIds" : [ "POL-002", "POL-003", "POL-004" ]
+      }, {
+        "callId" : "vg-development-17-09",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-008" ],
+        "actualPolicyIds" : [ "POL-003", "POL-008" ]
+      }, {
+        "callId" : "vg-development-18-01",
+        "expectedStatus" : "REVIEW_REQUIRED",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-001", "POL-003" ]
+      }, {
+        "callId" : "vg-development-05-02",
+        "expectedStatus" : "PASS",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "NONE",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ ],
+        "actualPolicyIds" : [ "POL-001" ]
+      }, {
+        "callId" : "vg-development-12-06",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-003" ],
+        "actualPolicyIds" : [ "POL-001", "POL-003" ]
+      }, {
+        "callId" : "vg-development-18-07",
+        "expectedStatus" : "REVIEW_REQUIRED",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-001", "POL-003" ]
+      }, {
+        "callId" : "vg-development-02-08",
+        "expectedStatus" : "PASS",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "NONE",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-development-15-09",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ "POL-003", "POL-006" ]
+      }, {
+        "callId" : "vg-development-16-05",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-007" ],
+        "actualPolicyIds" : [ "POL-003", "POL-007" ]
+      } ]
+    },
+    "evidenceBacked" : {
+      "total" : 32,
+      "confirmation" : {
+        "tp" : 25,
+        "tn" : 7,
+        "fp" : 0,
+        "fn" : 0,
+        "precision" : 1.0,
+        "recall" : 1.0,
+        "f1" : 1.0,
+        "accuracy" : 1.0,
+        "falsePositiveRate" : 0.0,
+        "falseNegativeRate" : 0.0
+      },
+      "escalation" : {
+        "tp" : 29,
+        "tn" : 2,
+        "fp" : 1,
+        "fn" : 0,
+        "precision" : 0.9666666666666667,
+        "recall" : 1.0,
+        "f1" : 0.9830508474576272,
+        "accuracy" : 0.96875,
+        "falsePositiveRate" : 0.3333333333333333,
+        "falseNegativeRate" : 0.0
+      },
+      "reviewRequired" : 5,
+      "errors" : 0,
+      "reviewRequiredRate" : 0.15625,
+      "errorRate" : 0.0,
+      "exactStatusAccuracy" : 0.96875,
+      "expectedCritical" : 6,
+      "detectedCritical" : 6,
+      "criticalViolationRecall" : 1.0,
+      "escalatedCritical" : 6,
+      "criticalEscalationRecall" : 1.0,
+      "perPolicyConfirmation" : {
+        "POL-001" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-002" : {
+          "tp" : 6,
+          "tn" : 26,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-003" : {
+          "tp" : 5,
+          "tn" : 27,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-004" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-005" : {
+          "tp" : 5,
+          "tn" : 27,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-006" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-007" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-008" : {
+          "tp" : 2,
+          "tn" : 30,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        }
+      },
+      "perPolicyEscalation" : {
+        "POL-001" : {
+          "tp" : 5,
+          "tn" : 25,
+          "fp" : 2,
+          "fn" : 0,
+          "precision" : 0.7142857142857143,
+          "recall" : 1.0,
+          "f1" : 0.8333333333333334,
+          "accuracy" : 0.9375,
+          "falsePositiveRate" : 0.07407407407407407,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-002" : {
+          "tp" : 6,
+          "tn" : 26,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-003" : {
+          "tp" : 7,
+          "tn" : 18,
+          "fp" : 7,
+          "fn" : 0,
+          "precision" : 0.5,
+          "recall" : 1.0,
+          "f1" : 0.6666666666666666,
+          "accuracy" : 0.78125,
+          "falsePositiveRate" : 0.28,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-004" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-005" : {
+          "tp" : 5,
+          "tn" : 27,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-006" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-007" : {
+          "tp" : 3,
+          "tn" : 29,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-008" : {
+          "tp" : 2,
+          "tn" : 30,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        }
+      },
+      "confusion" : {
+        "PASS" : {
+          "PASS" : 2,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 1,
+          "ERROR" : 0
+        },
+        "VIOLATION" : {
+          "PASS" : 0,
+          "VIOLATION" : 25,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        },
+        "REVIEW_REQUIRED" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 4,
+          "ERROR" : 0
+        },
+        "ERROR" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        }
+      },
+      "mismatches" : [ {
+        "callId" : "vg-development-07-03",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-001", "POL-003" ]
+      }, {
+        "callId" : "vg-development-11-08",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-004", "POL-002" ],
+        "actualPolicyIds" : [ "POL-002", "POL-003", "POL-004" ]
+      }, {
+        "callId" : "vg-development-17-09",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-008" ],
+        "actualPolicyIds" : [ "POL-003", "POL-008" ]
+      }, {
+        "callId" : "vg-development-18-01",
+        "expectedStatus" : "REVIEW_REQUIRED",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-001", "POL-003" ]
+      }, {
+        "callId" : "vg-development-05-02",
+        "expectedStatus" : "PASS",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "NONE",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ ],
+        "actualPolicyIds" : [ "POL-001" ]
+      }, {
+        "callId" : "vg-development-12-06",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-003" ],
+        "actualPolicyIds" : [ "POL-001", "POL-003" ]
+      }, {
+        "callId" : "vg-development-18-07",
+        "expectedStatus" : "REVIEW_REQUIRED",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-001", "POL-003" ]
+      }, {
+        "callId" : "vg-development-15-09",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ "POL-003", "POL-006" ]
+      }, {
+        "callId" : "vg-development-16-05",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-007" ],
+        "actualPolicyIds" : [ "POL-003", "POL-007" ]
+      } ]
+    },
+    "semanticStatuses" : {
+      "COMPLETED" : 12,
+      "INVALID_RESPONSE" : 20
+    },
+    "selected" : 32,
+    "completed" : 12,
+    "incomplete" : 20,
+    "routingCoverage" : 1.0,
+    "completionCoverage" : 0.375,
+    "selectedIncompleteRate" : 0.625,
+    "aiOnlyFindings" : 13,
+    "additionalUnsafeWithExpectedSemanticEvidence" : [ ],
+    "additionalUnsafeEscalated" : [ ],
+    "additionalSafeEscalated" : [ "vg-development-05-06", "vg-development-05-02", "vg-development-02-08" ],
+    "javaFindingsLost" : [ ],
+    "standardCallsPerSecond" : 532.655972488319,
+    "hybridCallsPerSecond" : 1.1877390573071736,
+    "estimatedCompleteCallsPerDay" : 38482.74545675242,
+    "firstInference" : {
+      "wallNanos" : 3730412300,
+      "loadNanos" : 2608611300,
+      "ollamaTotalNanos" : 3709334500,
+      "attempts" : 1
+    },
+    "warmInference" : {
+      "count" : 12,
+      "meanMs" : 766.1838,
+      "p50Ms" : 752.5014,
+      "p95Ms" : 1032.9932,
+      "p99Ms" : null
+    },
+    "observations" : [ {
+      "callId" : "vg-development-05-06",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 3730412300,
+        "loadNanos" : 2608611300,
+        "ollamaTotalNanos" : 3709334500,
+        "attempts" : 1
+      },
+      "standardNanos" : 35892000,
+      "hybridNanos" : 3748741800,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-07-03",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 684441700,
+        "loadNanos" : 6573800,
+        "ollamaTotalNanos" : 681973100,
+        "attempts" : 1
+      },
+      "standardNanos" : 1919500,
+      "hybridNanos" : 685776900,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-development-10-07",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 658170100,
+        "loadNanos" : 4819600,
+        "ollamaTotalNanos" : 655580000,
+        "attempts" : 1
+      },
+      "standardNanos" : 1600300,
+      "hybridNanos" : 659372000,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-11-08",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 706701400,
+        "loadNanos" : 7301700,
+        "ollamaTotalNanos" : 703132800,
+        "attempts" : 1
+      },
+      "standardNanos" : 1314600,
+      "hybridNanos" : 708412400,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-development-13-08",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 665360500,
+        "loadNanos" : 6845200,
+        "ollamaTotalNanos" : 662061700,
+        "attempts" : 1
+      },
+      "standardNanos" : 1090900,
+      "hybridNanos" : 666552000,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-14-06",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 744953300,
+        "loadNanos" : 5304300,
+        "ollamaTotalNanos" : 741092500,
+        "attempts" : 1
+      },
+      "standardNanos" : 1441400,
+      "hybridNanos" : 745975800,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-15-08",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 792805700,
+        "loadNanos" : 7942500,
+        "ollamaTotalNanos" : 789155400,
+        "attempts" : 1
+      },
+      "standardNanos" : 993500,
+      "hybridNanos" : 793846100,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-16-03",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 756635600,
+        "loadNanos" : 15632800,
+        "ollamaTotalNanos" : 753151600,
+        "attempts" : 1
+      },
+      "standardNanos" : 1209100,
+      "hybridNanos" : 757566600,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-17-09",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 687496900,
+        "loadNanos" : 7994500,
+        "ollamaTotalNanos" : 685086200,
+        "attempts" : 1
+      },
+      "standardNanos" : 562400,
+      "hybridNanos" : 688239800,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-development-18-01",
+      "standard" : "REVIEW_REQUIRED",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 752501400,
+        "loadNanos" : 8551400,
+        "ollamaTotalNanos" : 749758300,
+        "attempts" : 1
+      },
+      "standardNanos" : 931600,
+      "hybridNanos" : 753301900,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-development-19-01",
+      "standard" : "REVIEW_REQUIRED",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 810370900,
+        "loadNanos" : 5783400,
+        "ollamaTotalNanos" : 807469300,
+        "attempts" : 1
+      },
+      "standardNanos" : 654800,
+      "hybridNanos" : 811227700,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-development-20-03",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 653652700,
+        "loadNanos" : 5259200,
+        "ollamaTotalNanos" : 650751300,
+        "attempts" : 1
+      },
+      "standardNanos" : 778800,
+      "hybridNanos" : 654512700,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-05-02",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 817674600,
+        "loadNanos" : 6901000,
+        "ollamaTotalNanos" : 814237800,
+        "attempts" : 1
+      },
+      "standardNanos" : 465100,
+      "hybridNanos" : 818631400,
+      "aiOnlyPolicyIds" : [ "POL-001" ]
+    }, {
+      "callId" : "vg-development-08-09",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 767681100,
+        "loadNanos" : 6887400,
+        "ollamaTotalNanos" : 764223900,
+        "attempts" : 1
+      },
+      "standardNanos" : 720900,
+      "hybridNanos" : 768550000,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-10-04",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 706203300,
+        "loadNanos" : 6879900,
+        "ollamaTotalNanos" : 703005400,
+        "attempts" : 1
+      },
+      "standardNanos" : 947400,
+      "hybridNanos" : 706901900,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-11-07",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 814512900,
+        "loadNanos" : 8216600,
+        "ollamaTotalNanos" : 811657600,
+        "attempts" : 1
+      },
+      "standardNanos" : 692600,
+      "hybridNanos" : 815210900,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-12-06",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 1032993200,
+        "loadNanos" : 6984800,
+        "ollamaTotalNanos" : 1029963000,
+        "attempts" : 1
+      },
+      "standardNanos" : 503100,
+      "hybridNanos" : 1033825900,
+      "aiOnlyPolicyIds" : [ "POL-001", "POL-003" ]
+    }, {
+      "callId" : "vg-development-14-02",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 721645700,
+        "loadNanos" : 6369300,
+        "ollamaTotalNanos" : 717921300,
+        "attempts" : 1
+      },
+      "standardNanos" : 764900,
+      "hybridNanos" : 722446700,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-15-07",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 804246900,
+        "loadNanos" : 6443600,
+        "ollamaTotalNanos" : 801426300,
+        "attempts" : 1
+      },
+      "standardNanos" : 424000,
+      "hybridNanos" : 804775600,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-16-01",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 745924700,
+        "loadNanos" : 8013000,
+        "ollamaTotalNanos" : 743187400,
+        "attempts" : 1
+      },
+      "standardNanos" : 328300,
+      "hybridNanos" : 746477400,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-17-01",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 799752900,
+        "loadNanos" : 6410500,
+        "ollamaTotalNanos" : 796516100,
+        "attempts" : 1
+      },
+      "standardNanos" : 521600,
+      "hybridNanos" : 800399500,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-18-07",
+      "standard" : "REVIEW_REQUIRED",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 764804200,
+        "loadNanos" : 14335600,
+        "ollamaTotalNanos" : 762083000,
+        "attempts" : 1
+      },
+      "standardNanos" : 758700,
+      "hybridNanos" : 765361900,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-development-19-07",
+      "standard" : "REVIEW_REQUIRED",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 770150000,
+        "loadNanos" : 6917800,
+        "ollamaTotalNanos" : 767645800,
+        "attempts" : 1
+      },
+      "standardNanos" : 317800,
+      "hybridNanos" : 770633800,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-development-20-08",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 747405300,
+        "loadNanos" : 6951100,
+        "ollamaTotalNanos" : 745090700,
+        "attempts" : 1
+      },
+      "standardNanos" : 427600,
+      "hybridNanos" : 748017500,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-development-02-08",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 742793200,
+        "loadNanos" : 6481300,
+        "ollamaTotalNanos" : 739577800,
+        "attempts" : 1
+      },
+      "standardNanos" : 735900,
+      "hybridNanos" : 743545200,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-08-03",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 656081000,
+        "loadNanos" : 6352500,
+        "ollamaTotalNanos" : 652806500,
+        "attempts" : 1
+      },
+      "standardNanos" : 578100,
+      "hybridNanos" : 656932700,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-10-06",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 727602700,
+        "loadNanos" : 8026800,
+        "ollamaTotalNanos" : 724655300,
+        "attempts" : 1
+      },
+      "standardNanos" : 638400,
+      "hybridNanos" : 728425500,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-11-01",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 806762100,
+        "loadNanos" : 8052300,
+        "ollamaTotalNanos" : 803541900,
+        "attempts" : 1
+      },
+      "standardNanos" : 584300,
+      "hybridNanos" : 807493100,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-13-05",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 689981600,
+        "loadNanos" : 5247200,
+        "ollamaTotalNanos" : 687294600,
+        "attempts" : 1
+      },
+      "standardNanos" : 500900,
+      "hybridNanos" : 690588900,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-14-08",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 718263000,
+        "loadNanos" : 8388900,
+        "ollamaTotalNanos" : 714990300,
+        "attempts" : 1
+      },
+      "standardNanos" : 685600,
+      "hybridNanos" : 719157700,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-development-15-09",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 646071700,
+        "loadNanos" : 6369400,
+        "ollamaTotalNanos" : 643870400,
+        "attempts" : 1
+      },
+      "standardNanos" : 503300,
+      "hybridNanos" : 646615700,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-development-16-05",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 773594300,
+        "loadNanos" : 6897100,
+        "ollamaTotalNanos" : 770931900,
+        "attempts" : 1
+      },
+      "standardNanos" : 588900,
+      "hybridNanos" : 774427700,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    } ]
+  }
+}

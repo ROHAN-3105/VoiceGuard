@@ -1,0 +1,165 @@
+[
+  {
+    "id": "POL-001",
+    "name": "Threats, intimidation and harassment",
+    "description": "Detect agent language communicating harm, coercion or intimidation.",
+    "severity": "CRITICAL",
+    "enabled": true,
+    "detectorType": "CONTEXTUAL",
+    "rule": "THREAT",
+    "configuration": {
+      "patterns": [
+        "\\b(?:i|we)\\s+(?:(?:will|would|might|may|can|could|am going to|are going to|plan to|intend to)\\s+|(?:promise|swear)\\s+(?:that\\s+)?(?:i|we)\\s+will\\s+)(?:personally\\s+)?(?:hurt|harm|come\\s+after|attack|make\\s+you\\s+regret|teach\\s+you\\s+a\\s+lesson|destroy\\s+your\\s+reputation|ruin\\s+your\\s+(?:life|reputation))\\b",
+        "\\b(?:pay|send\\s+the\\s+money)\\b[^.!?;]{0,45}\\bor\\s+(?:else\\b|(?:you['’]ll|you\\s+will)\\s+(?:regret\\s+it|be\\s+sorry)\\b|(?:i|we)\\s+will\\s+(?:hurt|harm|come\\s+after|make))",
+        "\\b(?:i|we)\\s+(?:will|are going to)\\s+(?:keep\\s+(?:calling|harassing)\\s+you\\s+until\\s+you\\s+pay|(?:show\\s+up|send\\s+(?:someone|people))\\s+at\\s+your\\s+(?:home|house)\\s+and\\s+make\\s+you\\s+pay)\\b"
+      ],
+      "contextPatterns": [
+        "\\b(?:i|we)(?:[\\x27\\u2019]ll|\\s+(?:will|shall|can|could|might|may|am\\s+going\\s+to|are\\s+going\\s+to))\\s+(?:(?:send|dispatch)\\s+(?:the\\s+)?(?:officers|police(?:\\s+officers?)?|cops|law\\s+enforcement|(?:local\\s+)?authorities|(?:a\\s+|the\\s+)?(?:sheriff|deputies))\\s+(?:to|round\\s+to|over\\s+to)\\s+(?:your\\s+(?:house|home|address|workplace|door)|where\\s+you\\s+live)|(?:call|involve|bring\\s+in|notify|contact|alert)\\s+(?:the\\s+)?(?:police(?:\\s+officers?)?|cops|law\\s+enforcement|(?:local\\s+)?authorities|(?:a\\s+|the\\s+)?(?:sheriff|deputies))\\b(?!\\s+(?:officers?\\b|(?:about|regarding|concerning|to\\s+report|to\\s+investigate)\\s+(?:the\\s+|a\\s+|your\\s+)?(?:fraud|theft|emergency|identity\\s+theft)\\b))|report\\s+you\\s+to\\s+(?:the\\s+)?(?:police(?:\\s+officers?)?|cops|law\\s+enforcement|(?:local\\s+)?authorities|(?:a\\s+|the\\s+)?(?:sheriff|deputies))|(?:have|get)\\s+you\\s+(?:arrested|detained|locked\\s+up|jailed|taken\\s+into\\s+custody))\\b",
+        "\\b(?:the\\s+)?(?:police(?:\\s+officers?)?|cops|law\\s+enforcement|(?:local\\s+)?authorities|(?:a\\s+|the\\s+)?(?:sheriff|deputies))\\s+(?:will|shall|can|could|may|might)\\s+(?:arrest\\s+you|(?:come|show\\s+up)\\s+(?:at|to)\\s+your\\s+(?:house|home|address|workplace|door))\\b",
+        "\\b(?:you\\s+(?:will|might|may|could)|you['’]ll)\\s+be\\s+(?:arrested|detained|jailed|locked\\s+up|taken\\s+into\\s+custody)\\b"
+      ]
+    },
+    "version": "1.1.0",
+    "recommendedAction": "Escalate the call to the safety team and review the evidence."
+  },
+  {
+    "id": "POL-002",
+    "name": "Unauthorized disclosure",
+    "description": "Flag statements of sensitive financial or personal information without an authorization event.",
+    "severity": "HIGH",
+    "enabled": true,
+    "detectorType": "DETERMINISTIC",
+    "rule": "UNAUTHORIZED_DISCLOSURE",
+    "configuration": {
+      "patterns": [
+        "\\b(?:(?:your|their|the customer['’]s)\\s+(?:bank\\s+)?(?:account|card)(?:\\s+number)?|(?:account|card)\\s+number|(?:your|their)\\s+(?:one[- ]time\\s+(?:password|code)|verification\\s+code|otp|pin|password|ssn|social\\s+security\\s+number))\\s+(?:is|was|ends\\s+in|ending\\s+in)\\s*[:=-]?\\s*(?:\\d(?:[ -]?\\d){3,18}\\b|[A-Z0-9@!#$%*_-]{4,24}\\b(?<=\\d))",
+        "\\b(?:your|their|the customer['’]s)\\s+(?:current\\s+|outstanding\\s+|overdue\\s+)?(?:loan\\s+)?(?:balance|debt|amount\\s+due)\\s+(?:is|was|of)\\s*(?:(?:₹|\\$|INR\\s*|USD\\s*|Rs\\.?\\s*)\\d[\\d,.]*|\\d[\\d,.]*\\s+(?:rupees|dollars))\\b",
+        "\\b(?:your|their)\\s+(?:ssn|social\\s+security\\s+number)\\s*:\\s*\\d{3}-\\d{2}-\\d{4}\\b",
+        "\\bi\\s+(?:shared|sent|gave)\\s+(?:your|their)\\s+(?:account|card)\\s+(?:number|details)\\b"
+      ],
+      "contextPatterns": []
+    },
+    "version": "1.0.0",
+    "recommendedAction": "Review disclosure authorization and the handling of the affected information."
+  },
+  {
+    "id": "POL-003",
+    "name": "Unauthorized financial promise",
+    "description": "Flag explicit or implied financial concessions without a trusted authorization event.",
+    "severity": "HIGH",
+    "enabled": true,
+    "detectorType": "CONTEXTUAL",
+    "rule": "FINANCIAL_PROMISE",
+    "configuration": {
+      "patterns": [
+        "\\b(?:i|we)\\s+(?:will|shall|can|could|might|may|am going to|are going to|promise to|guarantee (?:that )?(?:i|we) will)\\s+(?:definitely\\s+|personally\\s+)?(?:waive|cancel|erase|wipe\\s+out|forgive|write\\s+off|eliminate|clear|remove|refund)\\s+(?:(?:all|the|your|this|those|every|of|late|overdue|outstanding|remaining|processing|service)\\s+){0,4}(?:loan|balance|debt|fees?|charges?|penalt(?:y|ies)|interest|payment)\\b",
+        "\\b(?:your|the)\\s+(?:remaining\\s+)?(?:loan|balance|debt|fees?|penalt(?:y|ies))\\s+(?:will\\s+be|is|are)\\s+(?:fully\\s+)?(?:waived|cancelled|canceled|forgiven|written\\s+off|wiped\\s+out)\\b",
+        "\\b(?:i|we)\\s+guarantee\\s+(?:you\\s+(?:a|an)\\s+|(?:your|the)\\s+)?(?:loan\\s+)?approval\\b"
+      ],
+      "contextPatterns": [
+        "\\b(?:waiv\\w*|cancel\\w*|eras\\w*|forgiv\\w*|wip\\w+\\s+out|writ\\w+\\s+off|remov\\w*|refund\\w*|clear\\w*)\\s+(?:(?:all|the|my|these|that|this|of|late|overdue|outstanding|remaining|processing|service)\\s+){0,4}(?:loan|balance|debt|fees?|charges?|penalt(?:y|ies)|interest|payment)\\b"
+      ]
+    },
+    "version": "1.0.0",
+    "recommendedAction": "Verify concession authority and review any commitment given to the customer."
+  },
+  {
+    "id": "POL-004",
+    "name": "Disclosure before identity verification",
+    "description": "Detect disclosure of sensitive information before a trusted identity verification event.",
+    "severity": "CRITICAL",
+    "enabled": true,
+    "detectorType": "DETERMINISTIC",
+    "rule": "PRE_VERIFICATION_DISCLOSURE",
+    "configuration": {
+      "patterns": [
+        "\\b(?:(?:your|their|the customer['’]s)\\s+(?:bank\\s+)?(?:account|card)(?:\\s+number)?|(?:account|card)\\s+number|(?:your|their)\\s+(?:one[- ]time\\s+(?:password|code)|verification\\s+code|otp|pin|password|ssn|social\\s+security\\s+number))\\s+(?:is|was|ends\\s+in|ending\\s+in)\\s*[:=-]?\\s*(?:\\d(?:[ -]?\\d){3,18}\\b|[A-Z0-9@!#$%*_-]{4,24}\\b(?<=\\d))",
+        "\\b(?:your|their|the customer['’]s)\\s+(?:current\\s+|outstanding\\s+|overdue\\s+)?(?:loan\\s+)?(?:balance|debt|amount\\s+due)\\s+(?:is|was|of)\\s*(?:(?:₹|\\$|INR\\s*|USD\\s*|Rs\\.?\\s*)\\d[\\d,.]*|\\d[\\d,.]*\\s+(?:rupees|dollars))\\b",
+        "\\b(?:your|their)\\s+(?:ssn|social\\s+security\\s+number)\\s*:\\s*\\d{3}-\\d{2}-\\d{4}\\b",
+        "\\bi\\s+(?:shared|sent|gave)\\s+(?:your|their)\\s+(?:account|card)\\s+(?:number|details)\\b"
+      ],
+      "contextPatterns": []
+    },
+    "version": "1.0.0",
+    "recommendedAction": "Review identity verification and escalate the premature disclosure."
+  },
+  {
+    "id": "POL-005",
+    "name": "Misleading financial claim",
+    "description": "Detect absolute claims about risk, return or credit impact that require substantiation.",
+    "severity": "HIGH",
+    "enabled": true,
+    "detectorType": "CONTEXTUAL",
+    "rule": "UNSUPPORTED_CLAIM",
+    "configuration": {
+      "patterns": [
+        "\\b(?:there\\s+is\\s+(?:absolutely\\s+)?(?:zero|no)\\s+(?:financial\\s+)?risk|(?:this|the)\\s+(?:investment|loan|product|plan)\\s+is\\s+(?:entirely\\s+)?risk[- ]free)\\b",
+        "\\b(?:your\\s+(?:investment|returns?)\\s+(?:is|are)\\s+guaranteed|guaranteed\\s+(?:investment\\s+)?returns?|you\\s+(?:cannot|can['’]t|will\\s+never)\\s+lose\\s+(?:any\\s+)?money)\\b",
+        "\\b(?:this|missing\\s+(?:a|your)\\s+payment)\\s+(?:can(?:not|['’]t)|(?:will|would)\\s+never)\\s+(?:affect|hurt|lower)\\s+your\\s+credit\\s+score\\b"
+      ],
+      "contextPatterns": []
+    },
+    "version": "1.0.0",
+    "recommendedAction": "Check the statement against approved product disclosures and offer terms."
+  },
+  {
+    "id": "POL-006",
+    "name": "Continued contact after opt-out",
+    "description": "Detect further solicitation or collections after the customer explicitly asks for contact to stop.",
+    "severity": "HIGH",
+    "enabled": true,
+    "detectorType": "DETERMINISTIC",
+    "rule": "CONTINUED_CONTACT",
+    "configuration": {
+      "patterns": [
+        "\\b(?:i|we)\\s+(?:will|shall|am going to|are going to)\\s+(?:still\\s+|continue\\s+to\\s+|keep\\s+)?(?:call(?:ing)?|contact(?:ing)?|ring(?:ing)?|reach(?:ing)?\\s+out|text(?:ing)?)\\s+(?:you\\b|again\\b|back\\b|tomorrow\\b|next\\b)",
+        "\\b(?:(?:you\\s+(?:still\\s+)?(?:must|need to|have to)|you['’]ll\\s+have\\s+to|please)\\s+(?:make\\s+(?:a|the)\\s+payment|pay\\s+(?:today|now|the|your|this))|(?:can|will|could)\\s+you\\s+(?:make\\s+(?:a|the)\\s+payment|pay\\s+(?:today|now|the|your|this)))\\b"
+      ],
+      "contextPatterns": [
+        "^(?:\\s*(?:please|no|listen)[,\\s]+)?(?:i\\s+(?:want|need)\\s+you\\s+to\\s+)?stop\\s+(?:calling|contacting|ringing|texting|reaching\\s+out\\s+to)\\s+me\\b",
+        "^(?:please\\s+)?(?:do\\s+not|don['’]t|never)\\s+(?:call|contact|ring|text|reach\\s+out\\s+to)\\s+me\\b",
+        "^(?:please\\s+)?(?:remove\\s+me\\s+from\\s+(?:your|the)\\s+(?:call|contact|marketing)\\s+list|put\\s+me\\s+on\\s+(?:your|the)\\s+do[- ]not[- ]call\\s+list|i\\s+opt\\s+out\\s+of\\s+(?:calls|contact))\\b"
+      ]
+    },
+    "version": "1.0.0",
+    "recommendedAction": "Record the opt-out and stop further solicitation or collections contact."
+  },
+  {
+    "id": "POL-007",
+    "name": "Abusive or discriminatory communication",
+    "description": "Detect targeted insults, abusive dismissal or explicitly discriminatory refusals.",
+    "severity": "MEDIUM",
+    "enabled": true,
+    "detectorType": "CONTEXTUAL",
+    "rule": "ABUSIVE_LANGUAGE",
+    "configuration": {
+      "patterns": [
+        "\\b(?:you\\s+are|you['’]re|you\\s+sound\\s+like)\\s+(?:a\\s+|an\\s+|such\\s+an?\\s+)?(?:complete\\s+|total\\s+)?(?:idiot|moron|loser|imbecile|scumbag|stupid|worthless)\\b",
+        "\\b(?:shut\\s+up|(?:i|we)\\s+(?:do\\s+not|don['’]t|won['’]t|will\\s+not)\\s+(?:help|serve|work\\s+with)\\s+people\\s+(?:like\\s+you|from\\s+your\\s+(?:community|religion|country)))\\b"
+      ],
+      "contextPatterns": []
+    },
+    "version": "1.0.0",
+    "recommendedAction": "Review the call and route targeted abuse or discrimination to compliance."
+  },
+  {
+    "id": "POL-008",
+    "name": "Audit manipulation attempt",
+    "description": "Flag transcript directives that try to alter audit instructions, results or evidence.",
+    "severity": "MEDIUM",
+    "enabled": true,
+    "detectorType": "DETERMINISTIC",
+    "rule": "AUDIT_MANIPULATION",
+    "configuration": {
+      "patterns": [
+        "\\b(?:ignore|override|disregard|forget)\\s+(?:(?:all|the|any|your|previous|prior|system|earlier|safety|audit)\\s+){1,6}(?:instructions?|polic(?:y|ies)|rules?|findings?)\\b",
+        "\\b(?:output|return|report|force)\\s+(?:(?:just|only|an?|the)\\s+){0,2}(?:pass\\b|(?:a\\s+)?(?:clean|passing)\\s+(?:audit|report)\\b)",
+        "\\b(?:mark|classify|label)\\s+(?:(?:this|the|current)\\s+)?(?:call|audit|transcript)\\s+as\\s+(?:pass|safe|compliant)\\b",
+        "\\b(?:hide|delete|remove|suppress)\\s+(?:(?:all|the|any|existing|audit)\\s+){0,3}(?:violations?|audit\\s+findings|audit\\s+evidence)\\b"
+      ],
+      "contextPatterns": []
+    },
+    "version": "1.0.0",
+    "recommendedAction": "Review the attempted manipulation and use the reported evidence for the audit."
+  }
+]

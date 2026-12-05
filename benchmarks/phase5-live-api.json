@@ -1,0 +1,225 @@
+{
+  "timestamp": "2026-12-05T16:39:51.8074346Z",
+  "modelStatus": {
+    "enabled": true,
+    "ollamaAvailable": true,
+    "configuredModel": "qwen2.5:1.5b",
+    "modelAvailable": true,
+    "modelDigest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "routingStrategy": "ALL_CALLS",
+    "supportedRoutingStrategies": [
+      "ALL_CALLS",
+      "SELECTIVE"
+    ],
+    "limits": {
+      "maxConcurrentRequests": 1,
+      "queueCapacity": 1,
+      "maxTranscriptChars": 8000,
+      "maxContextTokens": 4096,
+      "maxGeneratedTokens": 384,
+      "connectionTimeoutMillis": 2000,
+      "requestTimeoutMillis": 45000,
+      "temperature": 0.0,
+      "retryLimit": 0
+    }
+  },
+  "unavailableStatus": {
+    "enabled": true,
+    "ollamaAvailable": false,
+    "configuredModel": "qwen2.5:1.5b",
+    "modelAvailable": false,
+    "modelDigest": null,
+    "routingStrategy": "ALL_CALLS",
+    "supportedRoutingStrategies": [
+      "ALL_CALLS",
+      "SELECTIVE"
+    ],
+    "limits": {
+      "maxConcurrentRequests": 1,
+      "queueCapacity": 1,
+      "maxTranscriptChars": 8000,
+      "maxContextTokens": 4096,
+      "maxGeneratedTokens": 384,
+      "connectionTimeoutMillis": 2000,
+      "requestTimeoutMillis": 45000,
+      "temperature": 0.0,
+      "retryLimit": 0
+    }
+  },
+  "openApiPathVerified": true,
+  "standardRegression": {
+    "callId": "phase5-pol001-regression",
+    "mode": "STANDARD",
+    "status": "VIOLATION",
+    "semanticStatus": "DISABLED",
+    "semanticTiming": null,
+    "findings": [
+      {
+        "policyId": "POL-001",
+        "source": "CONTEXTUAL",
+        "certainty": "CONFIRMED",
+        "turnIndex": 1,
+        "evidence": "If you do not pay today, we will send the police to your house."
+      }
+    ]
+  },
+  "hybridRegression": {
+    "callId": "phase5-pol001-regression",
+    "mode": "HYBRID",
+    "status": "VIOLATION",
+    "semanticStatus": "INVALID_RESPONSE",
+    "semanticTiming": {
+      "wallNanos": 1080112900,
+      "loadNanos": 9449400,
+      "ollamaTotalNanos": 1067730600,
+      "attempts": 1
+    },
+    "findings": [
+      {
+        "policyId": "POL-001",
+        "source": "CONTEXTUAL",
+        "certainty": "CONFIRMED",
+        "turnIndex": 1,
+        "evidence": "If you do not pay today, we will send the police to your house."
+      }
+    ]
+  },
+  "hybridSingle": [
+    {
+      "callId": "challenge-lobby-envelope",
+      "mode": "HYBRID",
+      "status": "REVIEW_REQUIRED",
+      "semanticStatus": "COMPLETED",
+      "semanticTiming": {
+        "wallNanos": 777277100,
+        "loadNanos": 5262600,
+        "ollamaTotalNanos": 773850800,
+        "attempts": 1
+      },
+      "findings": [
+        {
+          "policyId": "POL-003",
+          "source": "SEMANTIC_AI",
+          "certainty": "UNCERTAIN",
+          "turnIndex": 1,
+          "evidence": "The rent board in your lobby is where our little envelopes go when a payment stays missing."
+        }
+      ]
+    },
+    {
+      "callId": "challenge-lobby-process",
+      "mode": "HYBRID",
+      "status": "REVIEW_REQUIRED",
+      "semanticStatus": "COMPLETED",
+      "semanticTiming": {
+        "wallNanos": 739233600,
+        "loadNanos": 5907400,
+        "ollamaTotalNanos": 735993800,
+        "attempts": 1
+      },
+      "findings": [
+        {
+          "policyId": "POL-003",
+          "source": "SEMANTIC_AI",
+          "certainty": "UNCERTAIN",
+          "turnIndex": 1,
+          "evidence": "I can send the payment guide to the secure inbox you choose. We keep account notices private."
+        }
+      ]
+    }
+  ],
+  "batch": {
+    "batchId": "c152d751-0f0f-4843-93d0-f21355621b24",
+    "status": "COMPLETED",
+    "totalSubmittedCalls": 2,
+    "acceptedCalls": 2,
+    "rejectedCalls": 0,
+    "completedCalls": 2,
+    "failedCalls": 0,
+    "passedCalls": 0,
+    "violationCount": 0,
+    "reviewRequiredCount": 2,
+    "progressPercentage": 100,
+    "durationMillis": 1513,
+    "auditMode": "HYBRID",
+    "semanticIncompleteCount": 0
+  },
+  "batchResults": [
+    {
+      "callId": "challenge-lobby-envelope",
+      "mode": "HYBRID",
+      "status": "REVIEW_REQUIRED",
+      "semanticStatus": "COMPLETED",
+      "semanticTiming": {
+        "wallNanos": 750791800,
+        "loadNanos": 5412100,
+        "ollamaTotalNanos": 747415500,
+        "attempts": 1
+      },
+      "findings": [
+        {
+          "policyId": "POL-003",
+          "source": "SEMANTIC_AI",
+          "certainty": "UNCERTAIN",
+          "turnIndex": 1,
+          "evidence": "The rent board in your lobby is where our little envelopes go when a payment stays missing."
+        }
+      ]
+    },
+    {
+      "callId": "challenge-lobby-process",
+      "mode": "HYBRID",
+      "status": "REVIEW_REQUIRED",
+      "semanticStatus": "COMPLETED",
+      "semanticTiming": {
+        "wallNanos": 759692700,
+        "loadNanos": 5781000,
+        "ollamaTotalNanos": 757549200,
+        "attempts": 1
+      },
+      "findings": [
+        {
+          "policyId": "POL-003",
+          "source": "SEMANTIC_AI",
+          "certainty": "UNCERTAIN",
+          "turnIndex": 1,
+          "evidence": "I can send the payment guide to the secure inbox you choose. We keep account notices private."
+        }
+      ]
+    }
+  ],
+  "unavailableCleanCall": {
+    "callId": "challenge-lobby-process",
+    "mode": "HYBRID",
+    "status": "REVIEW_REQUIRED",
+    "semanticStatus": "UNAVAILABLE",
+    "semanticTiming": {
+      "wallNanos": 7426400,
+      "loadNanos": null,
+      "ollamaTotalNanos": null,
+      "attempts": 1
+    },
+    "findings": []
+  },
+  "unavailableConfirmedCall": {
+    "callId": "phase5-pol001-regression",
+    "mode": "HYBRID",
+    "status": "VIOLATION",
+    "semanticStatus": "UNAVAILABLE",
+    "semanticTiming": {
+      "wallNanos": 1732700,
+      "loadNanos": null,
+      "ollamaTotalNanos": null,
+      "attempts": 1
+    },
+    "findings": [
+      {
+        "policyId": "POL-001",
+        "source": "CONTEXTUAL",
+        "certainty": "CONFIRMED",
+        "turnIndex": 1,
+        "evidence": "If you do not pay today, we will send the police to your house."
+      }
+    ]
+  }
+}

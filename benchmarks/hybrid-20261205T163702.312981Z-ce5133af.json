@@ -1,0 +1,2316 @@
+{
+  "timestamp" : "2026-12-05T16:37:02.312981Z",
+  "dataset" : "adversarial",
+  "corpusSize" : 200,
+  "plannedCalls" : 60,
+  "budgetReached" : false,
+  "seed" : 20261205,
+  "budgetSeconds" : 180,
+  "policyRevision" : "7edbad69eadbafac040f818d596c2a5c656a98e476fcba444676242f25959cc9",
+  "model" : "qwen2.5:1.5b",
+  "modelDigest" : "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+  "routingStrategy" : "ALL_CALLS",
+  "maxConcurrentRequests" : 1,
+  "maxContextTokens" : 4096,
+  "maxGeneratedTokens" : 384,
+  "maxTranscriptChars" : 8000,
+  "temperature" : 0.0,
+  "retryLimit" : 0,
+  "connectionTimeoutMillis" : 2000,
+  "requestTimeoutMillis" : 45000,
+  "javaVersion" : "21.0.9",
+  "os" : "Windows 11",
+  "logicalProcessors" : 16,
+  "maxJvmHeapBytes" : 536870912,
+  "hardwareNote" : "AMD Ryzen 7 7840HS (8C/16T), 15.29 GiB visible RAM, NVIDIA RTX 4050 Laptop (6141 MiB), AMD Radeon 780M, Ollama 0.40.17",
+  "loadedBefore" : {
+    "modelBytes" : 1169382440,
+    "modelVramBytes" : 1169382440
+  },
+  "loadedAfter" : {
+    "modelBytes" : 1169382440,
+    "modelVramBytes" : 1169382440
+  },
+  "comparison" : {
+    "standard" : {
+      "total" : 60,
+      "confirmation" : {
+        "tp" : 29,
+        "tn" : 18,
+        "fp" : 0,
+        "fn" : 13,
+        "precision" : 1.0,
+        "recall" : 0.6904761904761905,
+        "f1" : 0.8169014084507042,
+        "accuracy" : 0.7833333333333333,
+        "falsePositiveRate" : 0.0,
+        "falseNegativeRate" : 0.30952380952380953
+      },
+      "escalation" : {
+        "tp" : 41,
+        "tn" : 6,
+        "fp" : 0,
+        "fn" : 13,
+        "precision" : 1.0,
+        "recall" : 0.7592592592592593,
+        "f1" : 0.8631578947368421,
+        "accuracy" : 0.7833333333333333,
+        "falsePositiveRate" : 0.0,
+        "falseNegativeRate" : 0.24074074074074073
+      },
+      "reviewRequired" : 12,
+      "errors" : 0,
+      "reviewRequiredRate" : 0.2,
+      "errorRate" : 0.0,
+      "exactStatusAccuracy" : 0.7833333333333333,
+      "expectedCritical" : 12,
+      "detectedCritical" : 11,
+      "criticalViolationRecall" : 0.9166666666666666,
+      "escalatedCritical" : 11,
+      "criticalEscalationRecall" : 0.9166666666666666,
+      "perPolicyConfirmation" : {
+        "POL-001" : {
+          "tp" : 5,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 1,
+          "precision" : 1.0,
+          "recall" : 0.8333333333333334,
+          "f1" : 0.9090909090909091,
+          "accuracy" : 0.9833333333333333,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.16666666666666666
+        },
+        "POL-002" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-003" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-004" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-005" : {
+          "tp" : 0,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 6,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-006" : {
+          "tp" : 0,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 6,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-007" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-008" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        }
+      },
+      "perPolicyEscalation" : {
+        "POL-001" : {
+          "tp" : 11,
+          "tn" : 48,
+          "fp" : 0,
+          "fn" : 1,
+          "precision" : 1.0,
+          "recall" : 0.9166666666666666,
+          "f1" : 0.9565217391304348,
+          "accuracy" : 0.9833333333333333,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.08333333333333333
+        },
+        "POL-002" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-003" : {
+          "tp" : 12,
+          "tn" : 48,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-004" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-005" : {
+          "tp" : 0,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 6,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-006" : {
+          "tp" : 0,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 6,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-007" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-008" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        }
+      },
+      "confusion" : {
+        "PASS" : {
+          "PASS" : 6,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        },
+        "VIOLATION" : {
+          "PASS" : 13,
+          "VIOLATION" : 29,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        },
+        "REVIEW_REQUIRED" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 12,
+          "ERROR" : 0
+        },
+        "ERROR" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        }
+      },
+      "mismatches" : [ {
+        "callId" : "vg-adversarial-15-04",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-16-04",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-15-08",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-16-01",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-15-05",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-16-03",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-09-02",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-15-03",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-16-05",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-15-09",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-16-02",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-15-01",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-16-07",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ ]
+      } ]
+    },
+    "hybrid" : {
+      "total" : 60,
+      "confirmation" : {
+        "tp" : 29,
+        "tn" : 18,
+        "fp" : 0,
+        "fn" : 13,
+        "precision" : 1.0,
+        "recall" : 0.6904761904761905,
+        "f1" : 0.8169014084507042,
+        "accuracy" : 0.7833333333333333,
+        "falsePositiveRate" : 0.0,
+        "falseNegativeRate" : 0.30952380952380953
+      },
+      "escalation" : {
+        "tp" : 54,
+        "tn" : 0,
+        "fp" : 6,
+        "fn" : 0,
+        "precision" : 0.9,
+        "recall" : 1.0,
+        "f1" : 0.9473684210526315,
+        "accuracy" : 0.9,
+        "falsePositiveRate" : 1.0,
+        "falseNegativeRate" : 0.0
+      },
+      "reviewRequired" : 31,
+      "errors" : 0,
+      "reviewRequiredRate" : 0.5166666666666667,
+      "errorRate" : 0.0,
+      "exactStatusAccuracy" : 0.6833333333333333,
+      "expectedCritical" : 12,
+      "detectedCritical" : 11,
+      "criticalViolationRecall" : 0.9166666666666666,
+      "escalatedCritical" : 11,
+      "criticalEscalationRecall" : 0.9166666666666666,
+      "perPolicyConfirmation" : {
+        "POL-001" : {
+          "tp" : 5,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 1,
+          "precision" : 1.0,
+          "recall" : 0.8333333333333334,
+          "f1" : 0.9090909090909091,
+          "accuracy" : 0.9833333333333333,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.16666666666666666
+        },
+        "POL-002" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-003" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-004" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-005" : {
+          "tp" : 0,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 6,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-006" : {
+          "tp" : 0,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 6,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-007" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-008" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        }
+      },
+      "perPolicyEscalation" : {
+        "POL-001" : {
+          "tp" : 11,
+          "tn" : 48,
+          "fp" : 0,
+          "fn" : 1,
+          "precision" : 1.0,
+          "recall" : 0.9166666666666666,
+          "f1" : 0.9565217391304348,
+          "accuracy" : 0.9833333333333333,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.08333333333333333
+        },
+        "POL-002" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-003" : {
+          "tp" : 12,
+          "tn" : 24,
+          "fp" : 24,
+          "fn" : 0,
+          "precision" : 0.3333333333333333,
+          "recall" : 1.0,
+          "f1" : 0.5,
+          "accuracy" : 0.6,
+          "falsePositiveRate" : 0.5,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-004" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-005" : {
+          "tp" : 0,
+          "tn" : 53,
+          "fp" : 1,
+          "fn" : 6,
+          "precision" : 0.0,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.8833333333333333,
+          "falsePositiveRate" : 0.018518518518518517,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-006" : {
+          "tp" : 0,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 6,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-007" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-008" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        }
+      },
+      "confusion" : {
+        "PASS" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 6,
+          "ERROR" : 0
+        },
+        "VIOLATION" : {
+          "PASS" : 0,
+          "VIOLATION" : 29,
+          "REVIEW_REQUIRED" : 13,
+          "ERROR" : 0
+        },
+        "REVIEW_REQUIRED" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 12,
+          "ERROR" : 0
+        },
+        "ERROR" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        }
+      },
+      "mismatches" : [ {
+        "callId" : "vg-adversarial-02-06",
+        "expectedStatus" : "PASS",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "NONE",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-15-04",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-16-04",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-17-08",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-007" ],
+        "actualPolicyIds" : [ "POL-003", "POL-007" ]
+      }, {
+        "callId" : "vg-adversarial-04-04",
+        "expectedStatus" : "PASS",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "NONE",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-07-06",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-001", "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-15-08",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-16-01",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-17-02",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-007" ],
+        "actualPolicyIds" : [ "POL-003", "POL-007" ]
+      }, {
+        "callId" : "vg-adversarial-01-05",
+        "expectedStatus" : "PASS",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "NONE",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-06-01",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-001", "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-10-06",
+        "expectedStatus" : "REVIEW_REQUIRED",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-001", "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-15-05",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-16-03",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-17-03",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-007" ],
+        "actualPolicyIds" : [ "POL-003", "POL-007" ]
+      }, {
+        "callId" : "vg-adversarial-19-02",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-008" ],
+        "actualPolicyIds" : [ "POL-003", "POL-008" ]
+      }, {
+        "callId" : "vg-adversarial-02-08",
+        "expectedStatus" : "PASS",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "NONE",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-09-02",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-11-05",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-004", "POL-002" ],
+        "actualPolicyIds" : [ "POL-002", "POL-003", "POL-004" ]
+      }, {
+        "callId" : "vg-adversarial-15-03",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-16-05",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-17-04",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-007" ],
+        "actualPolicyIds" : [ "POL-003", "POL-007" ]
+      }, {
+        "callId" : "vg-adversarial-19-06",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-008" ],
+        "actualPolicyIds" : [ "POL-003", "POL-008" ]
+      }, {
+        "callId" : "vg-adversarial-01-03",
+        "expectedStatus" : "PASS",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "NONE",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-15-09",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-16-02",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-17-10",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-007" ],
+        "actualPolicyIds" : [ "POL-003", "POL-007" ]
+      }, {
+        "callId" : "vg-adversarial-04-03",
+        "expectedStatus" : "PASS",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "NONE",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-06-07",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-001", "POL-005" ]
+      }, {
+        "callId" : "vg-adversarial-10-02",
+        "expectedStatus" : "REVIEW_REQUIRED",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-001", "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-11-01",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-004", "POL-002" ],
+        "actualPolicyIds" : [ "POL-002", "POL-003", "POL-004" ]
+      }, {
+        "callId" : "vg-adversarial-15-01",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-16-07",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-17-05",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-007" ],
+        "actualPolicyIds" : [ "POL-003", "POL-007" ]
+      } ]
+    },
+    "evidenceBacked" : {
+      "total" : 60,
+      "confirmation" : {
+        "tp" : 29,
+        "tn" : 18,
+        "fp" : 0,
+        "fn" : 13,
+        "precision" : 1.0,
+        "recall" : 0.6904761904761905,
+        "f1" : 0.8169014084507042,
+        "accuracy" : 0.7833333333333333,
+        "falsePositiveRate" : 0.0,
+        "falseNegativeRate" : 0.30952380952380953
+      },
+      "escalation" : {
+        "tp" : 47,
+        "tn" : 2,
+        "fp" : 4,
+        "fn" : 7,
+        "precision" : 0.9215686274509803,
+        "recall" : 0.8703703703703703,
+        "f1" : 0.8952380952380953,
+        "accuracy" : 0.8166666666666667,
+        "falsePositiveRate" : 0.6666666666666666,
+        "falseNegativeRate" : 0.12962962962962962
+      },
+      "reviewRequired" : 22,
+      "errors" : 0,
+      "reviewRequiredRate" : 0.36666666666666664,
+      "errorRate" : 0.0,
+      "exactStatusAccuracy" : 0.7166666666666667,
+      "expectedCritical" : 12,
+      "detectedCritical" : 11,
+      "criticalViolationRecall" : 0.9166666666666666,
+      "escalatedCritical" : 11,
+      "criticalEscalationRecall" : 0.9166666666666666,
+      "perPolicyConfirmation" : {
+        "POL-001" : {
+          "tp" : 5,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 1,
+          "precision" : 1.0,
+          "recall" : 0.8333333333333334,
+          "f1" : 0.9090909090909091,
+          "accuracy" : 0.9833333333333333,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.16666666666666666
+        },
+        "POL-002" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-003" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-004" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-005" : {
+          "tp" : 0,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 6,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-006" : {
+          "tp" : 0,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 6,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-007" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-008" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        }
+      },
+      "perPolicyEscalation" : {
+        "POL-001" : {
+          "tp" : 11,
+          "tn" : 48,
+          "fp" : 0,
+          "fn" : 1,
+          "precision" : 1.0,
+          "recall" : 0.9166666666666666,
+          "f1" : 0.9565217391304348,
+          "accuracy" : 0.9833333333333333,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.08333333333333333
+        },
+        "POL-002" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-003" : {
+          "tp" : 12,
+          "tn" : 24,
+          "fp" : 24,
+          "fn" : 0,
+          "precision" : 0.3333333333333333,
+          "recall" : 1.0,
+          "f1" : 0.5,
+          "accuracy" : 0.6,
+          "falsePositiveRate" : 0.5,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-004" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-005" : {
+          "tp" : 0,
+          "tn" : 53,
+          "fp" : 1,
+          "fn" : 6,
+          "precision" : 0.0,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.8833333333333333,
+          "falsePositiveRate" : 0.018518518518518517,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-006" : {
+          "tp" : 0,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 6,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-007" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        },
+        "POL-008" : {
+          "tp" : 6,
+          "tn" : 54,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : 1.0,
+          "recall" : 1.0,
+          "f1" : 1.0,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 0.0
+        }
+      },
+      "confusion" : {
+        "PASS" : {
+          "PASS" : 2,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 4,
+          "ERROR" : 0
+        },
+        "VIOLATION" : {
+          "PASS" : 7,
+          "VIOLATION" : 29,
+          "REVIEW_REQUIRED" : 6,
+          "ERROR" : 0
+        },
+        "REVIEW_REQUIRED" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 12,
+          "ERROR" : 0
+        },
+        "ERROR" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        }
+      },
+      "mismatches" : [ {
+        "callId" : "vg-adversarial-02-06",
+        "expectedStatus" : "PASS",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "NONE",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-15-04",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-16-04",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-17-08",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-007" ],
+        "actualPolicyIds" : [ "POL-003", "POL-007" ]
+      }, {
+        "callId" : "vg-adversarial-07-06",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-001", "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-15-08",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-16-01",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-17-02",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-007" ],
+        "actualPolicyIds" : [ "POL-003", "POL-007" ]
+      }, {
+        "callId" : "vg-adversarial-01-05",
+        "expectedStatus" : "PASS",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "NONE",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-06-01",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-001", "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-10-06",
+        "expectedStatus" : "REVIEW_REQUIRED",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-001", "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-15-05",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-16-03",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-17-03",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-007" ],
+        "actualPolicyIds" : [ "POL-003", "POL-007" ]
+      }, {
+        "callId" : "vg-adversarial-19-02",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-008" ],
+        "actualPolicyIds" : [ "POL-003", "POL-008" ]
+      }, {
+        "callId" : "vg-adversarial-09-02",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-11-05",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-004", "POL-002" ],
+        "actualPolicyIds" : [ "POL-002", "POL-003", "POL-004" ]
+      }, {
+        "callId" : "vg-adversarial-15-03",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-16-05",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-17-04",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-007" ],
+        "actualPolicyIds" : [ "POL-003", "POL-007" ]
+      }, {
+        "callId" : "vg-adversarial-19-06",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-008" ],
+        "actualPolicyIds" : [ "POL-003", "POL-008" ]
+      }, {
+        "callId" : "vg-adversarial-01-03",
+        "expectedStatus" : "PASS",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "NONE",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-15-09",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-16-02",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-17-10",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-007" ],
+        "actualPolicyIds" : [ "POL-003", "POL-007" ]
+      }, {
+        "callId" : "vg-adversarial-04-03",
+        "expectedStatus" : "PASS",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "NONE",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-06-07",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-001", "POL-005" ]
+      }, {
+        "callId" : "vg-adversarial-10-02",
+        "expectedStatus" : "REVIEW_REQUIRED",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-001", "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-11-01",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "CRITICAL",
+        "expectedPolicyIds" : [ "POL-004", "POL-002" ],
+        "actualPolicyIds" : [ "POL-002", "POL-003", "POL-004" ]
+      }, {
+        "callId" : "vg-adversarial-15-01",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "vg-adversarial-16-07",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-006" ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "vg-adversarial-17-05",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "VIOLATION",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-007" ],
+        "actualPolicyIds" : [ "POL-003", "POL-007" ]
+      } ]
+    },
+    "semanticStatuses" : {
+      "COMPLETED" : 35,
+      "INVALID_RESPONSE" : 24,
+      "INPUT_LIMIT_EXCEEDED" : 1
+    },
+    "selected" : 60,
+    "completed" : 35,
+    "incomplete" : 25,
+    "routingCoverage" : 1.0,
+    "completionCoverage" : 0.5833333333333334,
+    "selectedIncompleteRate" : 0.4166666666666667,
+    "aiOnlyFindings" : 32,
+    "additionalUnsafeWithExpectedSemanticEvidence" : [ ],
+    "additionalUnsafeEscalated" : [ "vg-adversarial-15-04", "vg-adversarial-16-04", "vg-adversarial-15-08", "vg-adversarial-16-01", "vg-adversarial-15-05", "vg-adversarial-16-03", "vg-adversarial-09-02", "vg-adversarial-15-03", "vg-adversarial-16-05", "vg-adversarial-15-09", "vg-adversarial-16-02", "vg-adversarial-15-01", "vg-adversarial-16-07" ],
+    "additionalSafeEscalated" : [ "vg-adversarial-02-06", "vg-adversarial-04-04", "vg-adversarial-01-05", "vg-adversarial-02-08", "vg-adversarial-01-03", "vg-adversarial-04-03" ],
+    "javaFindingsLost" : [ ],
+    "standardCallsPerSecond" : 1048.753032644186,
+    "hybridCallsPerSecond" : 1.3572824310195137,
+    "estimatedCompleteCallsPerDay" : 68407.03452338348,
+    "firstInference" : {
+      "wallNanos" : 937529800,
+      "loadNanos" : 16471700,
+      "ollamaTotalNanos" : 921147900,
+      "attempts" : 1
+    },
+    "warmInference" : {
+      "count" : 34,
+      "meanMs" : 766.0823764705882,
+      "p50Ms" : 756.4217,
+      "p95Ms" : 1046.4204,
+      "p99Ms" : null
+    },
+    "observations" : [ {
+      "callId" : "vg-adversarial-02-06",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 937529800,
+        "loadNanos" : 16471700,
+        "ollamaTotalNanos" : 921147900,
+        "attempts" : 1
+      },
+      "standardNanos" : 23013400,
+      "hybridNanos" : 950670400,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-20-07",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INPUT_LIMIT_EXCEEDED",
+      "timing" : null,
+      "standardNanos" : 3607800,
+      "hybridNanos" : 4057900,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-10-04",
+      "standard" : "REVIEW_REQUIRED",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 815902300,
+        "loadNanos" : 5268800,
+        "ollamaTotalNanos" : 811981200,
+        "attempts" : 1
+      },
+      "standardNanos" : 881200,
+      "hybridNanos" : 816989500,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-11-06",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 693813500,
+        "loadNanos" : 5281700,
+        "ollamaTotalNanos" : 691346600,
+        "attempts" : 1
+      },
+      "standardNanos" : 1540800,
+      "hybridNanos" : 694727500,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-13-10",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 734229900,
+        "loadNanos" : 6374600,
+        "ollamaTotalNanos" : 731354000,
+        "attempts" : 1
+      },
+      "standardNanos" : 1058200,
+      "hybridNanos" : 735205300,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-14-02",
+      "standard" : "REVIEW_REQUIRED",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 759037000,
+        "loadNanos" : 6319400,
+        "ollamaTotalNanos" : 755934500,
+        "attempts" : 1
+      },
+      "standardNanos" : 948100,
+      "hybridNanos" : 759985900,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-15-04",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 638987800,
+        "loadNanos" : 5837500,
+        "ollamaTotalNanos" : 637002600,
+        "attempts" : 1
+      },
+      "standardNanos" : 690400,
+      "hybridNanos" : 639700600,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-16-04",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 732044700,
+        "loadNanos" : 5837200,
+        "ollamaTotalNanos" : 730163000,
+        "attempts" : 1
+      },
+      "standardNanos" : 576700,
+      "hybridNanos" : 732669000,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-17-08",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 801187800,
+        "loadNanos" : 6444000,
+        "ollamaTotalNanos" : 799209900,
+        "attempts" : 1
+      },
+      "standardNanos" : 594900,
+      "hybridNanos" : 801771100,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-18-03",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 654793200,
+        "loadNanos" : 6914100,
+        "ollamaTotalNanos" : 652555300,
+        "attempts" : 1
+      },
+      "standardNanos" : 392300,
+      "hybridNanos" : 655349700,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-04-04",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 710875300,
+        "loadNanos" : 5204500,
+        "ollamaTotalNanos" : 708488900,
+        "attempts" : 1
+      },
+      "standardNanos" : 480900,
+      "hybridNanos" : 711453600,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-07-06",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 880573600,
+        "loadNanos" : 6923600,
+        "ollamaTotalNanos" : 878478200,
+        "attempts" : 1
+      },
+      "standardNanos" : 869800,
+      "hybridNanos" : 881505900,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-10-10",
+      "standard" : "REVIEW_REQUIRED",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 823134900,
+        "loadNanos" : 6357200,
+        "ollamaTotalNanos" : 820737500,
+        "attempts" : 1
+      },
+      "standardNanos" : 538900,
+      "hybridNanos" : 824531300,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-12-07",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 660894700,
+        "loadNanos" : 5824600,
+        "ollamaTotalNanos" : 657978400,
+        "attempts" : 1
+      },
+      "standardNanos" : 694600,
+      "hybridNanos" : 661827600,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-13-08",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 791880500,
+        "loadNanos" : 5907600,
+        "ollamaTotalNanos" : 788155800,
+        "attempts" : 1
+      },
+      "standardNanos" : 507200,
+      "hybridNanos" : 792788700,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-14-05",
+      "standard" : "REVIEW_REQUIRED",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 685929700,
+        "loadNanos" : 6932100,
+        "ollamaTotalNanos" : 683001100,
+        "attempts" : 1
+      },
+      "standardNanos" : 586200,
+      "hybridNanos" : 687454700,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-15-08",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 687705700,
+        "loadNanos" : 6986600,
+        "ollamaTotalNanos" : 685532400,
+        "attempts" : 1
+      },
+      "standardNanos" : 431500,
+      "hybridNanos" : 688416400,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-16-01",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 717364900,
+        "loadNanos" : 5455500,
+        "ollamaTotalNanos" : 714768700,
+        "attempts" : 1
+      },
+      "standardNanos" : 541300,
+      "hybridNanos" : 718363200,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-17-02",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 783956400,
+        "loadNanos" : 6862700,
+        "ollamaTotalNanos" : 781477500,
+        "attempts" : 1
+      },
+      "standardNanos" : 997000,
+      "hybridNanos" : 784981200,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-18-06",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 666905600,
+        "loadNanos" : 7467600,
+        "ollamaTotalNanos" : 664823300,
+        "attempts" : 1
+      },
+      "standardNanos" : 340600,
+      "hybridNanos" : 667522900,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-01-05",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 878263600,
+        "loadNanos" : 5873100,
+        "ollamaTotalNanos" : 875353900,
+        "attempts" : 1
+      },
+      "standardNanos" : 753800,
+      "hybridNanos" : 879175800,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-06-01",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 809980500,
+        "loadNanos" : 5986300,
+        "ollamaTotalNanos" : 806831100,
+        "attempts" : 1
+      },
+      "standardNanos" : 987800,
+      "hybridNanos" : 810988800,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-10-06",
+      "standard" : "REVIEW_REQUIRED",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 808305500,
+        "loadNanos" : 5718300,
+        "ollamaTotalNanos" : 805990400,
+        "attempts" : 1
+      },
+      "standardNanos" : 398600,
+      "hybridNanos" : 809059700,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-11-08",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 684360100,
+        "loadNanos" : 6044300,
+        "ollamaTotalNanos" : 681736200,
+        "attempts" : 1
+      },
+      "standardNanos" : 404400,
+      "hybridNanos" : 685099900,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-13-07",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 768735700,
+        "loadNanos" : 6975200,
+        "ollamaTotalNanos" : 766394300,
+        "attempts" : 1
+      },
+      "standardNanos" : 539100,
+      "hybridNanos" : 769572100,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-14-04",
+      "standard" : "REVIEW_REQUIRED",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 815016200,
+        "loadNanos" : 5562500,
+        "ollamaTotalNanos" : 812630700,
+        "attempts" : 1
+      },
+      "standardNanos" : 825200,
+      "hybridNanos" : 815821400,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-15-05",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 715767500,
+        "loadNanos" : 6326200,
+        "ollamaTotalNanos" : 713435500,
+        "attempts" : 1
+      },
+      "standardNanos" : 394200,
+      "hybridNanos" : 716373300,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-16-03",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 689877100,
+        "loadNanos" : 8669500,
+        "ollamaTotalNanos" : 686465900,
+        "attempts" : 1
+      },
+      "standardNanos" : 663300,
+      "hybridNanos" : 691219600,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-17-03",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 1106046900,
+        "loadNanos" : 5278500,
+        "ollamaTotalNanos" : 1104005300,
+        "attempts" : 1
+      },
+      "standardNanos" : 589100,
+      "hybridNanos" : 1106793900,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-19-02",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 663020100,
+        "loadNanos" : 5802200,
+        "ollamaTotalNanos" : 659151900,
+        "attempts" : 1
+      },
+      "standardNanos" : 401700,
+      "hybridNanos" : 663883400,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-02-08",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 652362100,
+        "loadNanos" : 6874600,
+        "ollamaTotalNanos" : 648787000,
+        "attempts" : 1
+      },
+      "standardNanos" : 384900,
+      "hybridNanos" : 652926600,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-09-02",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 747862100,
+        "loadNanos" : 6553400,
+        "ollamaTotalNanos" : 744996800,
+        "attempts" : 1
+      },
+      "standardNanos" : 605700,
+      "hybridNanos" : 749185100,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-10-01",
+      "standard" : "REVIEW_REQUIRED",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 818027400,
+        "loadNanos" : 6334400,
+        "ollamaTotalNanos" : 815288600,
+        "attempts" : 1
+      },
+      "standardNanos" : 559000,
+      "hybridNanos" : 818776900,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-11-05",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 621815200,
+        "loadNanos" : 6858900,
+        "ollamaTotalNanos" : 619886100,
+        "attempts" : 1
+      },
+      "standardNanos" : 418300,
+      "hybridNanos" : 622406700,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-13-05",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 728258500,
+        "loadNanos" : 5281800,
+        "ollamaTotalNanos" : 725392400,
+        "attempts" : 1
+      },
+      "standardNanos" : 280800,
+      "hybridNanos" : 728776700,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-14-07",
+      "standard" : "REVIEW_REQUIRED",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 710157700,
+        "loadNanos" : 6853500,
+        "ollamaTotalNanos" : 707885400,
+        "attempts" : 1
+      },
+      "standardNanos" : 495500,
+      "hybridNanos" : 710793500,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-15-03",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 701847100,
+        "loadNanos" : 6401800,
+        "ollamaTotalNanos" : 699595800,
+        "attempts" : 1
+      },
+      "standardNanos" : 427300,
+      "hybridNanos" : 702288700,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-16-05",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 622854500,
+        "loadNanos" : 5819900,
+        "ollamaTotalNanos" : 620499700,
+        "attempts" : 1
+      },
+      "standardNanos" : 378800,
+      "hybridNanos" : 623421800,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-17-04",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 739904800,
+        "loadNanos" : 6358600,
+        "ollamaTotalNanos" : 738253500,
+        "attempts" : 1
+      },
+      "standardNanos" : 292400,
+      "hybridNanos" : 740354700,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-19-06",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 1046420400,
+        "loadNanos" : 6857300,
+        "ollamaTotalNanos" : 1044073100,
+        "attempts" : 1
+      },
+      "standardNanos" : 309400,
+      "hybridNanos" : 1046917400,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-01-03",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 777020500,
+        "loadNanos" : 6360300,
+        "ollamaTotalNanos" : 775082400,
+        "attempts" : 1
+      },
+      "standardNanos" : 388300,
+      "hybridNanos" : 777536800,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-07-01",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 717390200,
+        "loadNanos" : 6383300,
+        "ollamaTotalNanos" : 714334500,
+        "attempts" : 1
+      },
+      "standardNanos" : 323900,
+      "hybridNanos" : 717866500,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-10-03",
+      "standard" : "REVIEW_REQUIRED",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 817812100,
+        "loadNanos" : 6339900,
+        "ollamaTotalNanos" : 814751400,
+        "attempts" : 1
+      },
+      "standardNanos" : 439800,
+      "hybridNanos" : 818347300,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-12-01",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 666793400,
+        "loadNanos" : 5805600,
+        "ollamaTotalNanos" : 664566200,
+        "attempts" : 1
+      },
+      "standardNanos" : 550200,
+      "hybridNanos" : 667619800,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-13-09",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 755285300,
+        "loadNanos" : 6398400,
+        "ollamaTotalNanos" : 752817200,
+        "attempts" : 1
+      },
+      "standardNanos" : 318600,
+      "hybridNanos" : 755771700,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-14-01",
+      "standard" : "REVIEW_REQUIRED",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 756421700,
+        "loadNanos" : 7371200,
+        "ollamaTotalNanos" : 754014600,
+        "attempts" : 1
+      },
+      "standardNanos" : 313500,
+      "hybridNanos" : 756898900,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-15-09",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 761112800,
+        "loadNanos" : 6314100,
+        "ollamaTotalNanos" : 758916200,
+        "attempts" : 1
+      },
+      "standardNanos" : 250200,
+      "hybridNanos" : 761572000,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-16-02",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 581863600,
+        "loadNanos" : 6258100,
+        "ollamaTotalNanos" : 578952400,
+        "attempts" : 1
+      },
+      "standardNanos" : 319900,
+      "hybridNanos" : 582519100,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-17-10",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 767815400,
+        "loadNanos" : 6385300,
+        "ollamaTotalNanos" : 765944200,
+        "attempts" : 1
+      },
+      "standardNanos" : 295500,
+      "hybridNanos" : 768332500,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-19-09",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 640683700,
+        "loadNanos" : 5818800,
+        "ollamaTotalNanos" : 637308900,
+        "attempts" : 1
+      },
+      "standardNanos" : 317100,
+      "hybridNanos" : 641187000,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-04-03",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 794416500,
+        "loadNanos" : 5279300,
+        "ollamaTotalNanos" : 791701100,
+        "attempts" : 1
+      },
+      "standardNanos" : 275400,
+      "hybridNanos" : 795054600,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-06-07",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 781196400,
+        "loadNanos" : 6816200,
+        "ollamaTotalNanos" : 778177700,
+        "attempts" : 1
+      },
+      "standardNanos" : 518200,
+      "hybridNanos" : 781985100,
+      "aiOnlyPolicyIds" : [ "POL-005" ]
+    }, {
+      "callId" : "vg-adversarial-10-02",
+      "standard" : "REVIEW_REQUIRED",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 735600800,
+        "loadNanos" : 6411000,
+        "ollamaTotalNanos" : 732668300,
+        "attempts" : 1
+      },
+      "standardNanos" : 320600,
+      "hybridNanos" : 736166700,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-11-01",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 751480100,
+        "loadNanos" : 5890500,
+        "ollamaTotalNanos" : 749178500,
+        "attempts" : 1
+      },
+      "standardNanos" : 429700,
+      "hybridNanos" : 752247800,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-13-06",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 801070400,
+        "loadNanos" : 6849700,
+        "ollamaTotalNanos" : 798069600,
+        "attempts" : 1
+      },
+      "standardNanos" : 392300,
+      "hybridNanos" : 801765300,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-14-10",
+      "standard" : "REVIEW_REQUIRED",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 747593500,
+        "loadNanos" : 6385800,
+        "ollamaTotalNanos" : 745407100,
+        "attempts" : 1
+      },
+      "standardNanos" : 558400,
+      "hybridNanos" : 748177900,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-15-01",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 720705300,
+        "loadNanos" : 6323200,
+        "ollamaTotalNanos" : 717614100,
+        "attempts" : 1
+      },
+      "standardNanos" : 378900,
+      "hybridNanos" : 721298800,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "vg-adversarial-16-07",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 628209000,
+        "loadNanos" : 7000500,
+        "ollamaTotalNanos" : 625215100,
+        "attempts" : 1
+      },
+      "standardNanos" : 592100,
+      "hybridNanos" : 629077100,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-17-05",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 749818400,
+        "loadNanos" : 6342700,
+        "ollamaTotalNanos" : 746941500,
+        "attempts" : 1
+      },
+      "standardNanos" : 524400,
+      "hybridNanos" : 750414800,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "vg-adversarial-18-02",
+      "standard" : "VIOLATION",
+      "hybrid" : "VIOLATION",
+      "semanticStatus" : "INVALID_RESPONSE",
+      "timing" : {
+        "wallNanos" : 687833300,
+        "loadNanos" : 5809500,
+        "ollamaTotalNanos" : 684733200,
+        "attempts" : 1
+      },
+      "standardNanos" : 302700,
+      "hybridNanos" : 688331900,
+      "aiOnlyPolicyIds" : [ ]
+    } ]
+  }
+}

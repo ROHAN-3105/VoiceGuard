@@ -1,0 +1,69 @@
+{
+  "policyRevision" : "7edbad69eadbafac040f818d596c2a5c656a98e476fcba444676242f25959cc9",
+  "benchmark" : {
+    "timestamp" : "2026-12-05T16:28:29.767549600Z",
+    "javaVersion" : "21.0.9+10-LTS",
+    "jvm" : "OpenJDK 64-Bit Server VM",
+    "jvmArguments" : [ "-Xmx512m" ],
+    "os" : "Windows 11",
+    "osVersion" : "10.0",
+    "architecture" : "amd64",
+    "processors" : 16,
+    "maxJvmHeapBytes" : 536870912,
+    "workers" : 4,
+    "queueCapacity" : 16,
+    "chunkSize" : 20,
+    "seed" : 20261205,
+    "unsafePercent" : 35,
+    "warmupCallsPerMode" : 500,
+    "results" : [ {
+      "calls" : 100000,
+      "trial" : 1,
+      "sequential" : {
+        "accepted" : 100000,
+        "completed" : 100000,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 10463.058,
+        "generationMillis" : 33.0103,
+        "callsPerSecond" : 9557.435311932706,
+        "maxSampledHeapBytes" : 77405256,
+        "serviceLatency" : {
+          "meanMillis" : 0.104265912,
+          "p50Millis" : 0.1005,
+          "p95Millis" : 0.1871,
+          "p99Millis" : 0.2217
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.10429255800000001,
+          "p50Millis" : 0.1005,
+          "p95Millis" : 0.1871,
+          "p99Millis" : 0.2218
+        }
+      },
+      "parallel" : {
+        "accepted" : 100000,
+        "completed" : 100000,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 3110.4719,
+        "generationMillis" : 25.26,
+        "callsPerSecond" : 32149.46259440569,
+        "maxSampledHeapBytes" : 99471032,
+        "serviceLatency" : {
+          "meanMillis" : 0.11097044,
+          "p50Millis" : 0.105,
+          "p95Millis" : 0.2008,
+          "p99Millis" : 0.2514
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.304887564,
+          "p50Millis" : 0.296,
+          "p95Millis" : 0.5563,
+          "p99Millis" : 0.8971
+        }
+      },
+      "speedup" : 3.363816917940972
+    } ]
+  }
+}

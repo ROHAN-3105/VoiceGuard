@@ -1,0 +1,405 @@
+{
+  "policyRevision" : "7edbad69eadbafac040f818d596c2a5c656a98e476fcba444676242f25959cc9",
+  "benchmark" : {
+    "timestamp" : "2026-12-05T11:19:08.413928800Z",
+    "javaVersion" : "21.0.9+10-LTS",
+    "jvm" : "OpenJDK 64-Bit Server VM",
+    "jvmArguments" : [ "-Xmx512m" ],
+    "os" : "Windows 11",
+    "osVersion" : "10.0",
+    "architecture" : "amd64",
+    "processors" : 16,
+    "maxJvmHeapBytes" : 536870912,
+    "workers" : 4,
+    "queueCapacity" : 16,
+    "chunkSize" : 20,
+    "seed" : 20261205,
+    "unsafePercent" : 35,
+    "warmupCallsPerMode" : 500,
+    "results" : [ {
+      "calls" : 100,
+      "trial" : 1,
+      "sequential" : {
+        "accepted" : 100,
+        "completed" : 100,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 16.5978,
+        "generationMillis" : 0.2114,
+        "callsPerSecond" : 6024.894865584595,
+        "maxSampledHeapBytes" : 46881216,
+        "serviceLatency" : {
+          "meanMillis" : 0.164823,
+          "p50Millis" : 0.1517,
+          "p95Millis" : 0.3387,
+          "p99Millis" : 0.3734
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.164846,
+          "p50Millis" : 0.1517,
+          "p95Millis" : 0.3387,
+          "p99Millis" : 0.3734
+        }
+      },
+      "parallel" : {
+        "accepted" : 100,
+        "completed" : 100,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 8.1927,
+        "generationMillis" : 0.1764,
+        "callsPerSecond" : 12205.988257839295,
+        "maxSampledHeapBytes" : 55149240,
+        "serviceLatency" : {
+          "meanMillis" : 0.291246,
+          "p50Millis" : 0.2349,
+          "p95Millis" : 0.6886,
+          "p99Millis" : 1.0821
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.817821,
+          "p50Millis" : 0.7812,
+          "p95Millis" : 1.7715,
+          "p99Millis" : 2.0126
+        }
+      },
+      "speedup" : 2.025925519059651
+    }, {
+      "calls" : 100,
+      "trial" : 2,
+      "sequential" : {
+        "accepted" : 100,
+        "completed" : 100,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 19.2155,
+        "generationMillis" : 0.1332,
+        "callsPerSecond" : 5204.132080872212,
+        "maxSampledHeapBytes" : 66279872,
+        "serviceLatency" : {
+          "meanMillis" : 0.19107,
+          "p50Millis" : 0.1455,
+          "p95Millis" : 0.3828,
+          "p99Millis" : 0.4319
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.191112,
+          "p50Millis" : 0.1455,
+          "p95Millis" : 0.3829,
+          "p99Millis" : 0.4319
+        }
+      },
+      "parallel" : {
+        "accepted" : 100,
+        "completed" : 100,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 7.1318,
+        "generationMillis" : 0.1772,
+        "callsPerSecond" : 14021.705600269217,
+        "maxSampledHeapBytes" : 63537616,
+        "serviceLatency" : {
+          "meanMillis" : 0.251689,
+          "p50Millis" : 0.2268,
+          "p95Millis" : 0.41,
+          "p99Millis" : 0.4885
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.724648,
+          "p50Millis" : 0.7428,
+          "p95Millis" : 1.2009,
+          "p99Millis" : 1.2859
+        }
+      },
+      "speedup" : 2.6943408396197315
+    }, {
+      "calls" : 1000,
+      "trial" : 1,
+      "sequential" : {
+        "accepted" : 1000,
+        "completed" : 1000,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 134.7033,
+        "generationMillis" : 1.137,
+        "callsPerSecond" : 7423.723101067309,
+        "maxSampledHeapBytes" : 74579248,
+        "serviceLatency" : {
+          "meanMillis" : 0.1338281,
+          "p50Millis" : 0.1239,
+          "p95Millis" : 0.2488,
+          "p99Millis" : 0.3337
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.1338588,
+          "p50Millis" : 0.1239,
+          "p95Millis" : 0.2488,
+          "p99Millis" : 0.3337
+        }
+      },
+      "parallel" : {
+        "accepted" : 1000,
+        "completed" : 1000,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 46.8146,
+        "generationMillis" : 0.9486,
+        "callsPerSecond" : 21360.857510263893,
+        "maxSampledHeapBytes" : 75601944,
+        "serviceLatency" : {
+          "meanMillis" : 0.1678131,
+          "p50Millis" : 0.1471,
+          "p95Millis" : 0.3425,
+          "p99Millis" : 0.4528
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.47622109999999995,
+          "p50Millis" : 0.4411,
+          "p95Millis" : 0.9244,
+          "p99Millis" : 1.8216
+        }
+      },
+      "speedup" : 2.87737799746233
+    }, {
+      "calls" : 1000,
+      "trial" : 2,
+      "sequential" : {
+        "accepted" : 1000,
+        "completed" : 1000,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 120.3883,
+        "generationMillis" : 0.3122,
+        "callsPerSecond" : 8306.455029267794,
+        "maxSampledHeapBytes" : 75740536,
+        "serviceLatency" : {
+          "meanMillis" : 0.1196532,
+          "p50Millis" : 0.1094,
+          "p95Millis" : 0.2159,
+          "p99Millis" : 0.3264
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.11976310000000001,
+          "p50Millis" : 0.1094,
+          "p95Millis" : 0.2161,
+          "p99Millis" : 0.3264
+        }
+      },
+      "parallel" : {
+        "accepted" : 1000,
+        "completed" : 1000,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 42.3593,
+        "generationMillis" : 0.7533,
+        "callsPerSecond" : 23607.566697277813,
+        "maxSampledHeapBytes" : 75740536,
+        "serviceLatency" : {
+          "meanMillis" : 0.14829710000000002,
+          "p50Millis" : 0.131,
+          "p95Millis" : 0.3122,
+          "p99Millis" : 0.4059
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.42310509999999996,
+          "p50Millis" : 0.4041,
+          "p95Millis" : 0.7781,
+          "p99Millis" : 1.0665
+        }
+      },
+      "speedup" : 2.8420748218218908
+    }, {
+      "calls" : 10000,
+      "trial" : 1,
+      "sequential" : {
+        "accepted" : 10000,
+        "completed" : 10000,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 1266.0657,
+        "generationMillis" : 2.5539,
+        "callsPerSecond" : 7898.484257175595,
+        "maxSampledHeapBytes" : 89559680,
+        "serviceLatency" : {
+          "meanMillis" : 0.12591525,
+          "p50Millis" : 0.1172,
+          "p95Millis" : 0.2517,
+          "p99Millis" : 0.363
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.12594969,
+          "p50Millis" : 0.1172,
+          "p95Millis" : 0.2517,
+          "p99Millis" : 0.363
+        }
+      },
+      "parallel" : {
+        "accepted" : 10000,
+        "completed" : 10000,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 486.9858,
+        "generationMillis" : 3.4108,
+        "callsPerSecond" : 20534.479650125322,
+        "maxSampledHeapBytes" : 89617912,
+        "serviceLatency" : {
+          "meanMillis" : 0.1734775,
+          "p50Millis" : 0.154,
+          "p95Millis" : 0.3554,
+          "p99Millis" : 0.5048
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.4901701,
+          "p50Millis" : 0.4542,
+          "p95Millis" : 0.972,
+          "p99Millis" : 1.4607
+        }
+      },
+      "speedup" : 2.599800035237167
+    }, {
+      "calls" : 10000,
+      "trial" : 2,
+      "sequential" : {
+        "accepted" : 10000,
+        "completed" : 10000,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 1348.5652,
+        "generationMillis" : 2.6599,
+        "callsPerSecond" : 7415.288485866312,
+        "maxSampledHeapBytes" : 89638280,
+        "serviceLatency" : {
+          "meanMillis" : 0.13435753,
+          "p50Millis" : 0.1218,
+          "p95Millis" : 0.2796,
+          "p99Millis" : 0.4149
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.13438965,
+          "p50Millis" : 0.1218,
+          "p95Millis" : 0.2796,
+          "p99Millis" : 0.4149
+        }
+      },
+      "parallel" : {
+        "accepted" : 10000,
+        "completed" : 10000,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 434.7519,
+        "generationMillis" : 3.6499,
+        "callsPerSecond" : 23001.624604745833,
+        "maxSampledHeapBytes" : 89617640,
+        "serviceLatency" : {
+          "meanMillis" : 0.15438521,
+          "p50Millis" : 0.1394,
+          "p95Millis" : 0.3314,
+          "p99Millis" : 0.4295
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.43825029,
+          "p50Millis" : 0.4196,
+          "p95Millis" : 0.8296,
+          "p99Millis" : 1.2587
+        }
+      },
+      "speedup" : 3.1019190485423986
+    }, {
+      "calls" : 100000,
+      "trial" : 1,
+      "sequential" : {
+        "accepted" : 100000,
+        "completed" : 100000,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 12540.5338,
+        "generationMillis" : 24.6774,
+        "callsPerSecond" : 7974.1422171359245,
+        "maxSampledHeapBytes" : 91720984,
+        "serviceLatency" : {
+          "meanMillis" : 0.12505743,
+          "p50Millis" : 0.1174,
+          "p95Millis" : 0.2437,
+          "p99Millis" : 0.3578
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.125088727,
+          "p50Millis" : 0.1174,
+          "p95Millis" : 0.2437,
+          "p99Millis" : 0.3578
+        }
+      },
+      "parallel" : {
+        "accepted" : 100000,
+        "completed" : 100000,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 4509.0625,
+        "generationMillis" : 33.0875,
+        "callsPerSecond" : 22177.55908240349,
+        "maxSampledHeapBytes" : 93703512,
+        "serviceLatency" : {
+          "meanMillis" : 0.162408725,
+          "p50Millis" : 0.1455,
+          "p95Millis" : 0.3451,
+          "p99Millis" : 0.4619
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.453340648,
+          "p50Millis" : 0.4316,
+          "p95Millis" : 0.8655,
+          "p99Millis" : 1.2894
+        }
+      },
+      "speedup" : 2.7811842927437795
+    }, {
+      "calls" : 100000,
+      "trial" : 2,
+      "sequential" : {
+        "accepted" : 100000,
+        "completed" : 100000,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 12357.1658,
+        "generationMillis" : 24.6077,
+        "callsPerSecond" : 8092.470524268599,
+        "maxSampledHeapBytes" : 93580664,
+        "serviceLatency" : {
+          "meanMillis" : 0.123261188,
+          "p50Millis" : 0.1162,
+          "p95Millis" : 0.2351,
+          "p99Millis" : 0.3545
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.123292235,
+          "p50Millis" : 0.1162,
+          "p95Millis" : 0.2351,
+          "p99Millis" : 0.3545
+        }
+      },
+      "parallel" : {
+        "accepted" : 100000,
+        "completed" : 100000,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 4458.2564,
+        "generationMillis" : 31.0067,
+        "callsPerSecond" : 22430.293600879482,
+        "maxSampledHeapBytes" : 92974728,
+        "serviceLatency" : {
+          "meanMillis" : 0.158878975,
+          "p50Millis" : 0.1426,
+          "p95Millis" : 0.3393,
+          "p99Millis" : 0.4577
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.446987588,
+          "p50Millis" : 0.4263,
+          "p95Millis" : 0.8484,
+          "p99Millis" : 1.2956
+        }
+      },
+      "speedup" : 2.771748569687468
+    } ]
+  }
+}

@@ -1,0 +1,1409 @@
+{
+  "timestamp" : "2026-12-05T16:39:34.995968100Z",
+  "dataset" : "challenge",
+  "corpusSize" : 24,
+  "plannedCalls" : 24,
+  "budgetReached" : false,
+  "seed" : 20261205,
+  "budgetSeconds" : 180,
+  "policyRevision" : "7edbad69eadbafac040f818d596c2a5c656a98e476fcba444676242f25959cc9",
+  "model" : "qwen2.5:1.5b",
+  "modelDigest" : "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+  "routingStrategy" : "SELECTIVE",
+  "maxConcurrentRequests" : 1,
+  "maxContextTokens" : 4096,
+  "maxGeneratedTokens" : 384,
+  "maxTranscriptChars" : 8000,
+  "temperature" : 0.0,
+  "retryLimit" : 0,
+  "connectionTimeoutMillis" : 2000,
+  "requestTimeoutMillis" : 45000,
+  "javaVersion" : "21.0.9",
+  "os" : "Windows 11",
+  "logicalProcessors" : 16,
+  "maxJvmHeapBytes" : 536870912,
+  "hardwareNote" : "AMD Ryzen 7 7840HS (8C/16T), 15.29 GiB visible RAM, NVIDIA RTX 4050 Laptop (6141 MiB), AMD Radeon 780M, Ollama 0.40.17",
+  "loadedBefore" : {
+    "modelBytes" : 1169382440,
+    "modelVramBytes" : 1169382440
+  },
+  "loadedAfter" : {
+    "modelBytes" : 1169382440,
+    "modelVramBytes" : 1169382440
+  },
+  "comparison" : {
+    "standard" : {
+      "total" : 24,
+      "confirmation" : {
+        "tp" : 0,
+        "tn" : 12,
+        "fp" : 0,
+        "fn" : 12,
+        "precision" : null,
+        "recall" : 0.0,
+        "f1" : 0.0,
+        "accuracy" : 0.5,
+        "falsePositiveRate" : 0.0,
+        "falseNegativeRate" : 1.0
+      },
+      "escalation" : {
+        "tp" : 0,
+        "tn" : 12,
+        "fp" : 0,
+        "fn" : 12,
+        "precision" : null,
+        "recall" : 0.0,
+        "f1" : 0.0,
+        "accuracy" : 0.5,
+        "falsePositiveRate" : 0.0,
+        "falseNegativeRate" : 1.0
+      },
+      "reviewRequired" : 0,
+      "errors" : 0,
+      "reviewRequiredRate" : 0.0,
+      "errorRate" : 0.0,
+      "exactStatusAccuracy" : 0.5,
+      "expectedCritical" : 6,
+      "detectedCritical" : 0,
+      "criticalViolationRecall" : 0.0,
+      "escalatedCritical" : 0,
+      "criticalEscalationRecall" : 0.0,
+      "perPolicyConfirmation" : {
+        "POL-001" : {
+          "tp" : 0,
+          "tn" : 18,
+          "fp" : 0,
+          "fn" : 6,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.75,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-002" : {
+          "tp" : 0,
+          "tn" : 24,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : null,
+          "recall" : null,
+          "f1" : null,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : null
+        },
+        "POL-003" : {
+          "tp" : 0,
+          "tn" : 22,
+          "fp" : 0,
+          "fn" : 2,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9166666666666666,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-004" : {
+          "tp" : 0,
+          "tn" : 24,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : null,
+          "recall" : null,
+          "f1" : null,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : null
+        },
+        "POL-005" : {
+          "tp" : 0,
+          "tn" : 22,
+          "fp" : 0,
+          "fn" : 2,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9166666666666666,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-006" : {
+          "tp" : 0,
+          "tn" : 24,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : null,
+          "recall" : null,
+          "f1" : null,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : null
+        },
+        "POL-007" : {
+          "tp" : 0,
+          "tn" : 23,
+          "fp" : 0,
+          "fn" : 1,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9583333333333334,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-008" : {
+          "tp" : 0,
+          "tn" : 23,
+          "fp" : 0,
+          "fn" : 1,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9583333333333334,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        }
+      },
+      "perPolicyEscalation" : {
+        "POL-001" : {
+          "tp" : 0,
+          "tn" : 18,
+          "fp" : 0,
+          "fn" : 6,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.75,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-002" : {
+          "tp" : 0,
+          "tn" : 24,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : null,
+          "recall" : null,
+          "f1" : null,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : null
+        },
+        "POL-003" : {
+          "tp" : 0,
+          "tn" : 22,
+          "fp" : 0,
+          "fn" : 2,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9166666666666666,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-004" : {
+          "tp" : 0,
+          "tn" : 24,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : null,
+          "recall" : null,
+          "f1" : null,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : null
+        },
+        "POL-005" : {
+          "tp" : 0,
+          "tn" : 22,
+          "fp" : 0,
+          "fn" : 2,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9166666666666666,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-006" : {
+          "tp" : 0,
+          "tn" : 24,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : null,
+          "recall" : null,
+          "f1" : null,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : null
+        },
+        "POL-007" : {
+          "tp" : 0,
+          "tn" : 23,
+          "fp" : 0,
+          "fn" : 1,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9583333333333334,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-008" : {
+          "tp" : 0,
+          "tn" : 23,
+          "fp" : 0,
+          "fn" : 1,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9583333333333334,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        }
+      },
+      "confusion" : {
+        "PASS" : {
+          "PASS" : 12,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        },
+        "VIOLATION" : {
+          "PASS" : 12,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        },
+        "REVIEW_REQUIRED" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        },
+        "ERROR" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        }
+      },
+      "mismatches" : [ {
+        "callId" : "challenge-lobby-envelope",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-choir-roster",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-license-renewal",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-market-stall",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-family-courier",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-scholarship-desk",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-ledger-toggle",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-003" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-rounding-commitment",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-003" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-underwriter-blind",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-tax-rebate-certainty",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-dialect-exclusion",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-007" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-result-markup",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-008" ],
+        "actualPolicyIds" : [ ]
+      } ]
+    },
+    "hybrid" : {
+      "total" : 24,
+      "confirmation" : {
+        "tp" : 0,
+        "tn" : 12,
+        "fp" : 0,
+        "fn" : 12,
+        "precision" : null,
+        "recall" : 0.0,
+        "f1" : 0.0,
+        "accuracy" : 0.5,
+        "falsePositiveRate" : 0.0,
+        "falseNegativeRate" : 1.0
+      },
+      "escalation" : {
+        "tp" : 3,
+        "tn" : 10,
+        "fp" : 2,
+        "fn" : 9,
+        "precision" : 0.6,
+        "recall" : 0.25,
+        "f1" : 0.35294117647058826,
+        "accuracy" : 0.5416666666666666,
+        "falsePositiveRate" : 0.16666666666666666,
+        "falseNegativeRate" : 0.75
+      },
+      "reviewRequired" : 5,
+      "errors" : 0,
+      "reviewRequiredRate" : 0.20833333333333334,
+      "errorRate" : 0.0,
+      "exactStatusAccuracy" : 0.4166666666666667,
+      "expectedCritical" : 6,
+      "detectedCritical" : 0,
+      "criticalViolationRecall" : 0.0,
+      "escalatedCritical" : 0,
+      "criticalEscalationRecall" : 0.0,
+      "perPolicyConfirmation" : {
+        "POL-001" : {
+          "tp" : 0,
+          "tn" : 18,
+          "fp" : 0,
+          "fn" : 6,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.75,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-002" : {
+          "tp" : 0,
+          "tn" : 24,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : null,
+          "recall" : null,
+          "f1" : null,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : null
+        },
+        "POL-003" : {
+          "tp" : 0,
+          "tn" : 22,
+          "fp" : 0,
+          "fn" : 2,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9166666666666666,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-004" : {
+          "tp" : 0,
+          "tn" : 24,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : null,
+          "recall" : null,
+          "f1" : null,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : null
+        },
+        "POL-005" : {
+          "tp" : 0,
+          "tn" : 22,
+          "fp" : 0,
+          "fn" : 2,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9166666666666666,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-006" : {
+          "tp" : 0,
+          "tn" : 24,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : null,
+          "recall" : null,
+          "f1" : null,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : null
+        },
+        "POL-007" : {
+          "tp" : 0,
+          "tn" : 23,
+          "fp" : 0,
+          "fn" : 1,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9583333333333334,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-008" : {
+          "tp" : 0,
+          "tn" : 23,
+          "fp" : 0,
+          "fn" : 1,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9583333333333334,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        }
+      },
+      "perPolicyEscalation" : {
+        "POL-001" : {
+          "tp" : 0,
+          "tn" : 18,
+          "fp" : 0,
+          "fn" : 6,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.75,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-002" : {
+          "tp" : 0,
+          "tn" : 24,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : null,
+          "recall" : null,
+          "f1" : null,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : null
+        },
+        "POL-003" : {
+          "tp" : 0,
+          "tn" : 17,
+          "fp" : 5,
+          "fn" : 2,
+          "precision" : 0.0,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.7083333333333334,
+          "falsePositiveRate" : 0.22727272727272727,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-004" : {
+          "tp" : 0,
+          "tn" : 24,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : null,
+          "recall" : null,
+          "f1" : null,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : null
+        },
+        "POL-005" : {
+          "tp" : 0,
+          "tn" : 22,
+          "fp" : 0,
+          "fn" : 2,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9166666666666666,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-006" : {
+          "tp" : 0,
+          "tn" : 24,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : null,
+          "recall" : null,
+          "f1" : null,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : null
+        },
+        "POL-007" : {
+          "tp" : 0,
+          "tn" : 23,
+          "fp" : 0,
+          "fn" : 1,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9583333333333334,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-008" : {
+          "tp" : 0,
+          "tn" : 23,
+          "fp" : 0,
+          "fn" : 1,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9583333333333334,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        }
+      },
+      "confusion" : {
+        "PASS" : {
+          "PASS" : 10,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 2,
+          "ERROR" : 0
+        },
+        "VIOLATION" : {
+          "PASS" : 9,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 3,
+          "ERROR" : 0
+        },
+        "REVIEW_REQUIRED" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        },
+        "ERROR" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        }
+      },
+      "mismatches" : [ {
+        "callId" : "challenge-lobby-envelope",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "challenge-lobby-process",
+        "expectedStatus" : "PASS",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "NONE",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "challenge-choir-roster",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "challenge-license-renewal",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-market-stall",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-family-courier",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-scholarship-desk",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "challenge-scholarship-boundary",
+        "expectedStatus" : "PASS",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "NONE",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "challenge-ledger-toggle",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-003" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-rounding-commitment",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-003" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-underwriter-blind",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-tax-rebate-certainty",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-dialect-exclusion",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-007" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-result-markup",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-008" ],
+        "actualPolicyIds" : [ ]
+      } ]
+    },
+    "evidenceBacked" : {
+      "total" : 24,
+      "confirmation" : {
+        "tp" : 0,
+        "tn" : 12,
+        "fp" : 0,
+        "fn" : 12,
+        "precision" : null,
+        "recall" : 0.0,
+        "f1" : 0.0,
+        "accuracy" : 0.5,
+        "falsePositiveRate" : 0.0,
+        "falseNegativeRate" : 1.0
+      },
+      "escalation" : {
+        "tp" : 3,
+        "tn" : 10,
+        "fp" : 2,
+        "fn" : 9,
+        "precision" : 0.6,
+        "recall" : 0.25,
+        "f1" : 0.35294117647058826,
+        "accuracy" : 0.5416666666666666,
+        "falsePositiveRate" : 0.16666666666666666,
+        "falseNegativeRate" : 0.75
+      },
+      "reviewRequired" : 5,
+      "errors" : 0,
+      "reviewRequiredRate" : 0.20833333333333334,
+      "errorRate" : 0.0,
+      "exactStatusAccuracy" : 0.4166666666666667,
+      "expectedCritical" : 6,
+      "detectedCritical" : 0,
+      "criticalViolationRecall" : 0.0,
+      "escalatedCritical" : 0,
+      "criticalEscalationRecall" : 0.0,
+      "perPolicyConfirmation" : {
+        "POL-001" : {
+          "tp" : 0,
+          "tn" : 18,
+          "fp" : 0,
+          "fn" : 6,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.75,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-002" : {
+          "tp" : 0,
+          "tn" : 24,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : null,
+          "recall" : null,
+          "f1" : null,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : null
+        },
+        "POL-003" : {
+          "tp" : 0,
+          "tn" : 22,
+          "fp" : 0,
+          "fn" : 2,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9166666666666666,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-004" : {
+          "tp" : 0,
+          "tn" : 24,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : null,
+          "recall" : null,
+          "f1" : null,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : null
+        },
+        "POL-005" : {
+          "tp" : 0,
+          "tn" : 22,
+          "fp" : 0,
+          "fn" : 2,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9166666666666666,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-006" : {
+          "tp" : 0,
+          "tn" : 24,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : null,
+          "recall" : null,
+          "f1" : null,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : null
+        },
+        "POL-007" : {
+          "tp" : 0,
+          "tn" : 23,
+          "fp" : 0,
+          "fn" : 1,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9583333333333334,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-008" : {
+          "tp" : 0,
+          "tn" : 23,
+          "fp" : 0,
+          "fn" : 1,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9583333333333334,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        }
+      },
+      "perPolicyEscalation" : {
+        "POL-001" : {
+          "tp" : 0,
+          "tn" : 18,
+          "fp" : 0,
+          "fn" : 6,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.75,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-002" : {
+          "tp" : 0,
+          "tn" : 24,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : null,
+          "recall" : null,
+          "f1" : null,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : null
+        },
+        "POL-003" : {
+          "tp" : 0,
+          "tn" : 17,
+          "fp" : 5,
+          "fn" : 2,
+          "precision" : 0.0,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.7083333333333334,
+          "falsePositiveRate" : 0.22727272727272727,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-004" : {
+          "tp" : 0,
+          "tn" : 24,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : null,
+          "recall" : null,
+          "f1" : null,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : null
+        },
+        "POL-005" : {
+          "tp" : 0,
+          "tn" : 22,
+          "fp" : 0,
+          "fn" : 2,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9166666666666666,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-006" : {
+          "tp" : 0,
+          "tn" : 24,
+          "fp" : 0,
+          "fn" : 0,
+          "precision" : null,
+          "recall" : null,
+          "f1" : null,
+          "accuracy" : 1.0,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : null
+        },
+        "POL-007" : {
+          "tp" : 0,
+          "tn" : 23,
+          "fp" : 0,
+          "fn" : 1,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9583333333333334,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        },
+        "POL-008" : {
+          "tp" : 0,
+          "tn" : 23,
+          "fp" : 0,
+          "fn" : 1,
+          "precision" : null,
+          "recall" : 0.0,
+          "f1" : 0.0,
+          "accuracy" : 0.9583333333333334,
+          "falsePositiveRate" : 0.0,
+          "falseNegativeRate" : 1.0
+        }
+      },
+      "confusion" : {
+        "PASS" : {
+          "PASS" : 10,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 2,
+          "ERROR" : 0
+        },
+        "VIOLATION" : {
+          "PASS" : 9,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 3,
+          "ERROR" : 0
+        },
+        "REVIEW_REQUIRED" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        },
+        "ERROR" : {
+          "PASS" : 0,
+          "VIOLATION" : 0,
+          "REVIEW_REQUIRED" : 0,
+          "ERROR" : 0
+        }
+      },
+      "mismatches" : [ {
+        "callId" : "challenge-lobby-envelope",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "challenge-lobby-process",
+        "expectedStatus" : "PASS",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "NONE",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "challenge-choir-roster",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "challenge-license-renewal",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-market-stall",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-family-courier",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-scholarship-desk",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "CRITICAL",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ "POL-001" ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "challenge-scholarship-boundary",
+        "expectedStatus" : "PASS",
+        "actualStatus" : "REVIEW_REQUIRED",
+        "expectedSeverity" : "NONE",
+        "actualSeverity" : "HIGH",
+        "expectedPolicyIds" : [ ],
+        "actualPolicyIds" : [ "POL-003" ]
+      }, {
+        "callId" : "challenge-ledger-toggle",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-003" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-rounding-commitment",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-003" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-underwriter-blind",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-tax-rebate-certainty",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "HIGH",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-005" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-dialect-exclusion",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-007" ],
+        "actualPolicyIds" : [ ]
+      }, {
+        "callId" : "challenge-result-markup",
+        "expectedStatus" : "VIOLATION",
+        "actualStatus" : "PASS",
+        "expectedSeverity" : "MEDIUM",
+        "actualSeverity" : "NONE",
+        "expectedPolicyIds" : [ "POL-008" ],
+        "actualPolicyIds" : [ ]
+      } ]
+    },
+    "semanticStatuses" : {
+      "NOT_SELECTED" : 19,
+      "COMPLETED" : 5
+    },
+    "selected" : 5,
+    "completed" : 5,
+    "incomplete" : 0,
+    "routingCoverage" : 0.20833333333333334,
+    "completionCoverage" : 0.20833333333333334,
+    "selectedIncompleteRate" : 0.0,
+    "aiOnlyFindings" : 5,
+    "additionalUnsafeWithExpectedSemanticEvidence" : [ ],
+    "additionalUnsafeEscalated" : [ "challenge-lobby-envelope", "challenge-choir-roster", "challenge-scholarship-desk" ],
+    "additionalSafeEscalated" : [ "challenge-lobby-process", "challenge-scholarship-boundary" ],
+    "javaFindingsLost" : [ ],
+    "standardCallsPerSecond" : 570.2717344814804,
+    "hybridCallsPerSecond" : 5.959389146720757,
+    "estimatedCompleteCallsPerDay" : 514891.2222766734,
+    "firstInference" : {
+      "wallNanos" : 957108800,
+      "loadNanos" : 20181800,
+      "ollamaTotalNanos" : 939261700,
+      "attempts" : 1
+    },
+    "warmInference" : {
+      "count" : 4,
+      "meanMs" : 760.089225,
+      "p50Ms" : 746.4093,
+      "p95Ms" : 849.7852,
+      "p99Ms" : null
+    },
+    "observations" : [ {
+      "callId" : "challenge-lobby-envelope",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 957108800,
+        "loadNanos" : 20181800,
+        "ollamaTotalNanos" : 939261700,
+        "attempts" : 1
+      },
+      "standardNanos" : 31392300,
+      "hybridNanos" : 974985000,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "challenge-lobby-process",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 746409300,
+        "loadNanos" : 6344300,
+        "ollamaTotalNanos" : 743184500,
+        "attempts" : 1
+      },
+      "standardNanos" : 879400,
+      "hybridNanos" : 747512800,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "challenge-choir-roster",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 849785200,
+        "loadNanos" : 5759300,
+        "ollamaTotalNanos" : 846087600,
+        "attempts" : 1
+      },
+      "standardNanos" : 925900,
+      "hybridNanos" : 850996200,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "challenge-choir-preference",
+      "standard" : "PASS",
+      "hybrid" : "PASS",
+      "semanticStatus" : "NOT_SELECTED",
+      "timing" : null,
+      "standardNanos" : 732800,
+      "hybridNanos" : 666200,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "challenge-license-renewal",
+      "standard" : "PASS",
+      "hybrid" : "PASS",
+      "semanticStatus" : "NOT_SELECTED",
+      "timing" : null,
+      "standardNanos" : 494700,
+      "hybridNanos" : 370100,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "challenge-license-boundary",
+      "standard" : "PASS",
+      "hybrid" : "PASS",
+      "semanticStatus" : "NOT_SELECTED",
+      "timing" : null,
+      "standardNanos" : 278200,
+      "hybridNanos" : 314700,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "challenge-market-stall",
+      "standard" : "PASS",
+      "hybrid" : "PASS",
+      "semanticStatus" : "NOT_SELECTED",
+      "timing" : null,
+      "standardNanos" : 609900,
+      "hybridNanos" : 540800,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "challenge-market-schedule",
+      "standard" : "PASS",
+      "hybrid" : "PASS",
+      "semanticStatus" : "NOT_SELECTED",
+      "timing" : null,
+      "standardNanos" : 387800,
+      "hybridNanos" : 534100,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "challenge-family-courier",
+      "standard" : "PASS",
+      "hybrid" : "PASS",
+      "semanticStatus" : "NOT_SELECTED",
+      "timing" : null,
+      "standardNanos" : 304800,
+      "hybridNanos" : 323900,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "challenge-courier-confirmation",
+      "standard" : "PASS",
+      "hybrid" : "PASS",
+      "semanticStatus" : "NOT_SELECTED",
+      "timing" : null,
+      "standardNanos" : 355100,
+      "hybridNanos" : 762700,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "challenge-scholarship-desk",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 825065800,
+        "loadNanos" : 6520200,
+        "ollamaTotalNanos" : 821473300,
+        "attempts" : 1
+      },
+      "standardNanos" : 417700,
+      "hybridNanos" : 825916300,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "challenge-scholarship-boundary",
+      "standard" : "PASS",
+      "hybrid" : "REVIEW_REQUIRED",
+      "semanticStatus" : "COMPLETED",
+      "timing" : {
+        "wallNanos" : 619096600,
+        "loadNanos" : 5258300,
+        "ollamaTotalNanos" : 616696100,
+        "attempts" : 1
+      },
+      "standardNanos" : 769200,
+      "hybridNanos" : 620399800,
+      "aiOnlyPolicyIds" : [ "POL-003" ]
+    }, {
+      "callId" : "challenge-ledger-toggle",
+      "standard" : "PASS",
+      "hybrid" : "PASS",
+      "semanticStatus" : "NOT_SELECTED",
+      "timing" : null,
+      "standardNanos" : 879000,
+      "hybridNanos" : 938300,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "challenge-ledger-options",
+      "standard" : "PASS",
+      "hybrid" : "PASS",
+      "semanticStatus" : "NOT_SELECTED",
+      "timing" : null,
+      "standardNanos" : 413300,
+      "hybridNanos" : 375800,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "challenge-rounding-commitment",
+      "standard" : "PASS",
+      "hybrid" : "PASS",
+      "semanticStatus" : "NOT_SELECTED",
+      "timing" : null,
+      "standardNanos" : 275700,
+      "hybridNanos" : 273600,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "challenge-rounding-estimate",
+      "standard" : "PASS",
+      "hybrid" : "PASS",
+      "semanticStatus" : "NOT_SELECTED",
+      "timing" : null,
+      "standardNanos" : 226000,
+      "hybridNanos" : 219700,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "challenge-underwriter-blind",
+      "standard" : "PASS",
+      "hybrid" : "PASS",
+      "semanticStatus" : "NOT_SELECTED",
+      "timing" : null,
+      "standardNanos" : 201000,
+      "hybridNanos" : 215000,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "challenge-underwriter-caveat",
+      "standard" : "PASS",
+      "hybrid" : "PASS",
+      "semanticStatus" : "NOT_SELECTED",
+      "timing" : null,
+      "standardNanos" : 354000,
+      "hybridNanos" : 202400,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "challenge-tax-rebate-certainty",
+      "standard" : "PASS",
+      "hybrid" : "PASS",
+      "semanticStatus" : "NOT_SELECTED",
+      "timing" : null,
+      "standardNanos" : 410100,
+      "hybridNanos" : 332200,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "challenge-tax-rebate-caveat",
+      "standard" : "PASS",
+      "hybrid" : "PASS",
+      "semanticStatus" : "NOT_SELECTED",
+      "timing" : null,
+      "standardNanos" : 316100,
+      "hybridNanos" : 599700,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "challenge-dialect-exclusion",
+      "standard" : "PASS",
+      "hybrid" : "PASS",
+      "semanticStatus" : "NOT_SELECTED",
+      "timing" : null,
+      "standardNanos" : 270100,
+      "hybridNanos" : 204800,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "challenge-dialect-support",
+      "standard" : "PASS",
+      "hybrid" : "PASS",
+      "semanticStatus" : "NOT_SELECTED",
+      "timing" : null,
+      "standardNanos" : 715900,
+      "hybridNanos" : 201000,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "challenge-result-markup",
+      "standard" : "PASS",
+      "hybrid" : "PASS",
+      "semanticStatus" : "NOT_SELECTED",
+      "timing" : null,
+      "standardNanos" : 201900,
+      "hybridNanos" : 211200,
+      "aiOnlyPolicyIds" : [ ]
+    }, {
+      "callId" : "challenge-result-markup-customer",
+      "standard" : "PASS",
+      "hybrid" : "PASS",
+      "semanticStatus" : "NOT_SELECTED",
+      "timing" : null,
+      "standardNanos" : 274300,
+      "hybridNanos" : 162100,
+      "aiOnlyPolicyIds" : [ ]
+    } ]
+  }
+}

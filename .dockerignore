@@ -1,0 +1,8 @@
+*
+!pom.xml
+!src/
+!src/**
+!data/
+!data/**
+!benchmarks/
+!benchmarks/*.json

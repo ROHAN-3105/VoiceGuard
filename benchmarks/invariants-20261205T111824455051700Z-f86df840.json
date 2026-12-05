@@ -1,0 +1,9 @@
+{
+  "timestamp" : "2026-12-05T11:18:24.455051700Z",
+  "policyRevision" : "7edbad69eadbafac040f818d596c2a5c656a98e476fcba444676242f25959cc9",
+  "status" : "VERIFIED",
+  "evaluatedCalls" : 50,
+  "evaluationErrors" : 0,
+  "benchmarkErrors" : 0,
+  "runtimeChecks" : [ "Decision consistency", "Policy and speaker scope", "Exact evidence attribution", "Explicit terminal audit errors" ]
+}

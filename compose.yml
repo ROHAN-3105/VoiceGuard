@@ -1,0 +1,90 @@
+name: voiceguard
+
+services:
+  mysql:
+    image: mysql:8.4.13@sha256:a81d043930e51745522bd5c430961cf8286f0a23f0a9a2a6e0108f7ea71b0902
+    environment:
+      MYSQL_DATABASE: ${VOICEGUARD_MYSQL_DATABASE:-voiceguard}
+      MYSQL_USER: ${VOICEGUARD_MYSQL_USER:-voiceguard}
+      MYSQL_PASSWORD: ${VOICEGUARD_MYSQL_PASSWORD:-voiceguard-demo-app}
+      MYSQL_ROOT_PASSWORD: ${VOICEGUARD_MYSQL_ROOT_PASSWORD:-voiceguard-demo-root}
+    volumes:
+      - mysql-data:/var/lib/mysql
+    networks: [database]
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - >-
+          MYSQL_PWD="$${MYSQL_PASSWORD}" mysql --protocol=TCP --host=127.0.0.1
+          --user="$${MYSQL_USER}" --database="$${MYSQL_DATABASE}" --batch --execute="SELECT 1"
+      interval: 5s
+      timeout: 4s
+      retries: 20
+      start_period: 30s
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: .
+      target: backend
+    environment:
+      SPRING_PROFILES_ACTIVE: mysql
+      MYSQL_HOST: mysql
+      MYSQL_PORT: "3306"
+      MYSQL_DATABASE: ${VOICEGUARD_MYSQL_DATABASE:-voiceguard}
+      MYSQL_USER: ${VOICEGUARD_MYSQL_USER:-voiceguard}
+      MYSQL_PASSWORD: ${VOICEGUARD_MYSQL_PASSWORD:-voiceguard-demo-app}
+      SERVER_SHUTDOWN: graceful
+      SPRING_LIFECYCLE_TIMEOUT_PER_SHUTDOWN_PHASE: 45s
+      VOICEGUARD_SEMANTIC_ENABLED: ${VOICEGUARD_SEMANTIC_ENABLED:-false}
+      VOICEGUARD_SEMANTIC_BASEURL: ${VOICEGUARD_SEMANTIC_BASEURL:-http://localhost:11434}
+      VOICEGUARD_SEMANTIC_MODEL: ${VOICEGUARD_SEMANTIC_MODEL:-qwen2.5:1.5b}
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks: [app, database]
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "--silent", "--max-time", "3", "http://127.0.0.1:8080/actuator/health"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+      start_period: 25s
+    restart: unless-stopped
+    stop_grace_period: 60s
+
+  frontend:
+    build:
+      context: ./frontend
+      additional_contexts:
+        dataset: ./data
+        reports: ./benchmarks
+    ports:
+      - "127.0.0.1:${VOICEGUARD_PORT:-3000}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks: [app]
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/healthz"]
+      interval: 5s
+      timeout: 4s
+      retries: 10
+    restart: unless-stopped
+
+  evaluator:
+    profiles: [evaluation]
+    build:
+      context: .
+      target: evaluator
+    network_mode: none
+    volumes:
+      - evaluation-reports:/app/reports
+
+networks:
+  app: {}
+  database:
+    internal: true
+
+volumes:
+  mysql-data:
+  evaluation-reports:

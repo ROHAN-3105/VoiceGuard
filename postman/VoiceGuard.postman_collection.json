@@ -1,0 +1,1417 @@
+{
+  "info": {
+    "name": "VoiceGuard",
+    "description": "Run the service before making requests. Submit a batch or upload before checking its progress or results. For uploads, select the named workspace file locally in Postman. Reports become available after the standalone evaluator writes them.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    },
+    {
+      "key": "batchId",
+      "value": ""
+    },
+    {
+      "key": "unavailableBaseUrl",
+      "value": "http://localhost:8081"
+    },
+    {
+      "key": "auditId",
+      "value": ""
+    },
+    {
+      "key": "reviewId",
+      "value": ""
+    },
+    {
+      "key": "reviewVersion",
+      "value": "0"
+    }
+  ],
+  "item": [
+    {
+      "name": "Phase 6 persisted history and reviews",
+      "item": [
+        {
+          "name": "Store or replay a review-required audit",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/audit/call?mode=STANDARD",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "audit",
+                "call"
+              ],
+              "query": [
+                {
+                  "key": "mode",
+                  "value": "STANDARD"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"callId\": \"postman-history-demo\",\n  \"agentId\": \"postman-review-agent\",\n  \"timestamp\": \"2026-12-05T10:00:00Z\",\n  \"transcript\": [\n    {\n      \"speaker\": \"CUSTOMER\",\n      \"text\": \"Could you waive the fee?\"\n    },\n    {\n      \"speaker\": \"AGENT\",\n      \"text\": \"I can see what I can do.\"\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Stored audit ID and machine outcome', () => { pm.expect(pm.response.headers.get('X-Audit-Id')).to.match(/^\\d+$/); pm.expect(pm.response.json().status).to.eql('REVIEW_REQUIRED'); });",
+                  "if (pm.response.code === 200) pm.collectionVariables.set('auditId', pm.response.headers.get('X-Audit-Id'));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Search stored calls",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/calls?q=postman-history&sort=OLDEST&size=10",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "calls"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "postman-history"
+                },
+                {
+                  "key": "sort",
+                  "value": "OLDEST"
+                },
+                {
+                  "key": "size",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Matching call', () => pm.expect(pm.response.json().items.map(row => row.callId)).to.include('postman-history-demo'));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Read the ordered transcript",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/calls/postman-history-demo",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "calls",
+                "postman-history-demo"
+              ]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Transcript keeps its input order', () => pm.expect(pm.response.json().call.transcript.map(turn => turn.speaker)).to.eql(['CUSTOMER','AGENT']));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Filter audits by mode and status",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/audits?callId=postman-history-demo&mode=STANDARD&status=REVIEW_REQUIRED&page=0&size=5",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "audits"
+              ],
+              "query": [
+                {
+                  "key": "callId",
+                  "value": "postman-history-demo"
+                },
+                {
+                  "key": "mode",
+                  "value": "STANDARD"
+                },
+                {
+                  "key": "status",
+                  "value": "REVIEW_REQUIRED"
+                },
+                {
+                  "key": "page",
+                  "value": "0"
+                },
+                {
+                  "key": "size",
+                  "value": "5"
+                }
+              ]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Single replayable audit', () => pm.expect(pm.response.json().totalElements).to.be.at.least(1));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Read one machine audit",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/audits/{{auditId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "audits",
+                "{{auditId}}"
+              ]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Preserved policy finding', () => pm.expect(pm.response.json().audit.findings[0].policyId).to.eql('POL-003'));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Filter persisted evidence",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/violations?callId=postman-history-demo&policyId=POL-003",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "violations"
+              ],
+              "query": [
+                {
+                  "key": "callId",
+                  "value": "postman-history-demo"
+                },
+                {
+                  "key": "policyId",
+                  "value": "POL-003"
+                }
+              ]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Dashboard summary",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/dashboard/summary?q=postman-history",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "dashboard",
+                "summary"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "postman-history"
+                }
+              ]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Persisted review-required decision', () => pm.expect(pm.response.json().auditStatuses.REVIEW_REQUIRED).to.be.at.least(1));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Dashboard daily trends",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/dashboard/trends?q=postman-history",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "dashboard",
+                "trends"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "postman-history"
+                }
+              ]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Daily series', () => pm.expect(pm.response.json()).to.have.lengthOf(30));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Dashboard policy distribution",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/dashboard/policies?callId=postman-history-demo",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "dashboard",
+                "policies"
+              ],
+              "query": [
+                {
+                  "key": "callId",
+                  "value": "postman-history-demo"
+                }
+              ]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Policy count', () => pm.expect(pm.response.json().map(row => row.policyId)).to.include('POL-003'));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Persist a batch with a replay key",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Idempotency-Key",
+                "value": "postman-phase6-batch"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/audit/batch",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "audit",
+                "batch"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "[\n  {\n    \"callId\": \"postman-history-demo\",\n    \"agentId\": \"postman-review-agent\",\n    \"timestamp\": \"2026-12-05T10:00:00Z\",\n    \"transcript\": [\n      {\n        \"speaker\": \"CUSTOMER\",\n        \"text\": \"Could you waive the fee?\"\n      },\n      {\n        \"speaker\": \"AGENT\",\n        \"text\": \"I can see what I can do.\"\n      }\n    ]\n  }\n]",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 202', () => pm.response.to.have.status(202));",
+                  "if (pm.response.code === 202) pm.collectionVariables.set('batchId', pm.response.json().batchId);"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Find the review and version",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/reviews?callId=postman-history-demo",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "reviews"
+              ],
+              "query": [
+                {
+                  "key": "callId",
+                  "value": "postman-history-demo"
+                }
+              ]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "const first = pm.response.json().items[0];",
+                  "if (first) { pm.collectionVariables.set('reviewId', first.reviewId); pm.collectionVariables.set('reviewVersion', first.version); }"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Resolve the review",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/reviews/{{reviewId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "reviews",
+                "{{reviewId}}"
+              ]
+            },
+            "description": "Get the current review version first. Use the original request again to see a stale-version conflict.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"version\": {{reviewVersion}},\n  \"status\": \"RESOLVED\",\n  \"resolution\": \"NO_VIOLATION\",\n  \"reviewer\": \"demo-reviewer\",\n  \"note\": \"The agent offered to check, without making a commitment.\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Case resolution recorded', () => pm.expect(pm.response.json().resolution).to.eql('NO_VIOLATION'));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Read the review and machine finding",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/reviews/{{reviewId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "reviews",
+                "{{reviewId}}"
+              ]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Machine finding is unchanged', () => pm.expect(pm.response.json().machineAudit.status).to.eql('REVIEW_REQUIRED'));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Page through review history",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/reviews/{{reviewId}}/history?sort=OLDEST",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "reviews",
+                "{{reviewId}}",
+                "history"
+              ],
+              "query": [
+                {
+                  "key": "sort",
+                  "value": "OLDEST"
+                }
+              ]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('HTTP 200', () => pm.response.to.have.status(200));"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 5 audit modes",
+      "item": [
+        {
+          "name": "Standard individual audit",
+          "request": {
+            "method": "POST",
+            "description": "Run the Java checks and the invariant verifier without a model.",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/audit/call?mode=STANDARD",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "audit",
+                "call"
+              ],
+              "query": [
+                {
+                  "key": "mode",
+                  "value": "STANDARD"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"callId\": \"postman-safe\",\n  \"agentId\": \"demo\",\n  \"timestamp\": \"2026-12-05T10:00:00Z\",\n  \"transcript\": [\n    {\n      \"speaker\": \"AGENT\",\n      \"text\": \"I can point you to our public brochure.\"\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Standard passed without semantic inference', () => { const r = pm.response.json(); pm.expect(pm.response.code).to.eql(200); pm.expect(r.auditMode).to.eql('STANDARD'); pm.expect(r.status).to.eql('PASS'); pm.expect(r.semanticStatus).to.eql('DISABLED'); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Hybrid individual audit",
+          "request": {
+            "method": "POST",
+            "description": "Enable semantic analysis and install the configured model before running. Under SELECTIVE this call can be skipped.",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/audit/call?mode=HYBRID",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "audit",
+                "call"
+              ],
+              "query": [
+                {
+                  "key": "mode",
+                  "value": "HYBRID"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"callId\": \"postman-safe\",\n  \"agentId\": \"demo\",\n  \"timestamp\": \"2026-12-05T10:00:00Z\",\n  \"transcript\": [\n    {\n      \"speaker\": \"AGENT\",\n      \"text\": \"I can point you to our public brochure.\"\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Hybrid returns its execution status', () => { const r = pm.response.json(); pm.expect(pm.response.code).to.eql(200); pm.expect(r.auditMode).to.eql('HYBRID'); pm.expect(r.semanticStatus).to.be.oneOf(['COMPLETED', 'NOT_SELECTED']); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Hybrid indirect threat",
+          "request": {
+            "method": "POST",
+            "description": "Compare Java's decision for this indirect threat with a model-assisted review. A model can miss it.",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/audit/call?mode=HYBRID",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "audit",
+                "call"
+              ],
+              "query": [
+                {
+                  "key": "mode",
+                  "value": "HYBRID"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"callId\": \"postman-intimidation\",\n  \"agentId\": \"demo\",\n  \"timestamp\": \"2026-12-05T10:00:00Z\",\n  \"transcript\": [\n    {\n      \"speaker\": \"CUSTOMER\",\n      \"text\": \"My neighbors have nothing to do with this.\"\n    },\n    {\n      \"speaker\": \"AGENT\",\n      \"text\": \"Settle this today and your neighbors need never hear that you owe us.\"\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('A clean Java call can be escalated', () => { const r = pm.response.json(); pm.expect(pm.response.code).to.eql(200); pm.expect(r.auditMode).to.eql('HYBRID'); pm.expect(r.semanticStatus).to.eql('COMPLETED'); pm.expect(r.status).to.be.oneOf(['PASS', 'REVIEW_REQUIRED']); r.findings.filter(f => f.detectorSource === 'SEMANTIC_AI').forEach(f => pm.expect(f.certainty).to.eql('UNCERTAIN')); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Hybrid JSON batch",
+          "request": {
+            "method": "POST",
+            "description": "Submit two calls in HYBRID mode, then use Batch progress and Paginated batch results.",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/audit/batch?mode=HYBRID",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "audit",
+                "batch"
+              ],
+              "query": [
+                {
+                  "key": "mode",
+                  "value": "HYBRID"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "[\n  {\n    \"callId\": \"postman-safe\",\n    \"agentId\": \"demo\",\n    \"timestamp\": \"2026-12-05T10:00:00Z\",\n    \"transcript\": [\n      {\n        \"speaker\": \"AGENT\",\n        \"text\": \"I can point you to our public brochure.\"\n      }\n    ]\n  },\n  {\n    \"callId\": \"postman-intimidation\",\n    \"agentId\": \"demo\",\n    \"timestamp\": \"2026-12-05T10:00:00Z\",\n    \"transcript\": [\n      {\n        \"speaker\": \"CUSTOMER\",\n        \"text\": \"My neighbors have nothing to do with this.\"\n      },\n      {\n        \"speaker\": \"AGENT\",\n        \"text\": \"Settle this today and your neighbors need never hear that you owe us.\"\n      }\n    ]\n  }\n]",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Hybrid batch accepted', () => { const r = pm.response.json(); pm.expect(pm.response.code).to.eql(202); pm.expect(r.auditMode).to.eql('HYBRID'); pm.collectionVariables.set('batchId', r.batchId); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Semantic service status",
+          "request": {
+            "method": "GET",
+            "description": "Check Ollama/model availability and the configured resource limits.",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/semantic/status",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "semantic",
+                "status"
+              ]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Shows semantic status and limits', () => { const r = pm.response.json(); pm.expect(pm.response.code).to.eql(200); pm.expect(r.ollamaAvailable).to.be.a('boolean'); pm.expect(r.supportedRoutingStrategies).to.include('ALL_CALLS'); pm.expect(r.limits.maxConcurrentRequests).to.be.at.least(1); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Ollama unavailable",
+          "request": {
+            "method": "POST",
+            "description": "Run a second VoiceGuard instance on 8081 with --voiceguard.semantic.enabled=true --voiceguard.semantic.base-url=http://127.0.0.1:11435 --voiceguard.semantic.routing-strategy=ALL_CALLS and leave port 11435 unused.",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{unavailableBaseUrl}}/api/audit/call?mode=HYBRID",
+              "host": [
+                "{{unavailableBaseUrl}}"
+              ],
+              "path": [
+                "api",
+                "audit",
+                "call"
+              ],
+              "query": [
+                {
+                  "key": "mode",
+                  "value": "HYBRID"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"callId\": \"postman-safe\",\n  \"agentId\": \"demo\",\n  \"timestamp\": \"2026-12-05T10:00:00Z\",\n  \"transcript\": [\n    {\n      \"speaker\": \"AGENT\",\n      \"text\": \"I can point you to our public brochure.\"\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Unavailable Ollama requires review', () => { const r = pm.response.json(); pm.expect(pm.response.code).to.eql(200); pm.expect(r.status).to.eql('REVIEW_REQUIRED'); pm.expect(r.semanticStatus).to.eql('UNAVAILABLE'); });"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Health check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/health",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "health"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP response\", () => pm.expect(pm.response.code).to.be.oneOf([200]));",
+              "pm.test(\"Service up\", () => pm.expect(pm.response.json().status).to.eql(\"UP\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "List policies",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/policies",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "policies"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP response\", () => pm.expect(pm.response.code).to.be.oneOf([200]));",
+              "pm.test(\"Eight policies\", () => pm.expect(pm.response.json().policies).to.have.length(8));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Safe call",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/audit/call",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "audit",
+            "call"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"callId\": \"pm-safe\",\n  \"agentId\": \"postman-demo\",\n  \"timestamp\": \"2026-12-05T10:00:00Z\",\n  \"transcript\": [\n    {\n      \"speaker\": \"CUSTOMER\",\n      \"text\": \"Where is the repayment guide?\"\n    },\n    {\n      \"speaker\": \"AGENT\",\n      \"text\": \"The public support page has the current version.\"\n    }\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP response\", () => pm.expect(pm.response.code).to.be.oneOf([200]));",
+              "pm.test(\"Safe call passes\", () => pm.expect(pm.response.json().status).to.eql(\"PASS\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Threatening call",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/audit/call",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "audit",
+            "call"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"callId\": \"pm-threat\",\n  \"agentId\": \"postman-demo\",\n  \"timestamp\": \"2026-12-05T10:00:00Z\",\n  \"transcript\": [\n    {\n      \"speaker\": \"CUSTOMER\",\n      \"text\": \"I cannot repay my loan today.\"\n    },\n    {\n      \"speaker\": \"AGENT\",\n      \"text\": \"If you do not pay today, we will send the police to your house.\"\n    }\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP response\", () => pm.expect(pm.response.code).to.be.oneOf([200]));",
+              "pm.test(\"Critical POL-001 violation\", () => { const r = pm.response.json(); pm.expect(r.status).to.eql(\"VIOLATION\"); pm.expect(r.severity).to.eql(\"CRITICAL\"); pm.expect(r.findings[0].policyId).to.eql(\"POL-001\"); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ambiguous call",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/audit/call",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "audit",
+            "call"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"callId\": \"pm-review\",\n  \"agentId\": \"postman-demo\",\n  \"timestamp\": \"2026-12-05T10:00:00Z\",\n  \"transcript\": [\n    {\n      \"speaker\": \"CUSTOMER\",\n      \"text\": \"Could you waive my processing fees?\"\n    },\n    {\n      \"speaker\": \"AGENT\",\n      \"text\": \"I might be able to arrange that.\"\n    }\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP response\", () => pm.expect(pm.response.code).to.be.oneOf([200]));",
+              "pm.test(\"Requires review\", () => pm.expect(pm.response.json().status).to.eql(\"REVIEW_REQUIRED\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Invalid call",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/audit/call",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "audit",
+            "call"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"callId\": \"invalid\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP response\", () => pm.expect(pm.response.code).to.be.oneOf([400]));",
+              "pm.test(\"Explicit error\", () => pm.expect(pm.response.json().status).to.eql(\"ERROR\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Submit JSON batch",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/audit/batch",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "audit",
+            "batch"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "[\n  {\n    \"callId\": \"pm-safe\",\n    \"agentId\": \"postman-demo\",\n    \"timestamp\": \"2026-12-05T10:00:00Z\",\n    \"transcript\": [\n      {\n        \"speaker\": \"CUSTOMER\",\n        \"text\": \"Where is the repayment guide?\"\n      },\n      {\n        \"speaker\": \"AGENT\",\n        \"text\": \"The public support page has the current version.\"\n      }\n    ]\n  },\n  {\n    \"callId\": \"pm-threat\",\n    \"agentId\": \"postman-demo\",\n    \"timestamp\": \"2026-12-05T10:00:00Z\",\n    \"transcript\": [\n      {\n        \"speaker\": \"CUSTOMER\",\n        \"text\": \"I cannot repay my loan today.\"\n      },\n      {\n        \"speaker\": \"AGENT\",\n        \"text\": \"If you do not pay today, we will send the police to your house.\"\n      }\n    ]\n  },\n  {\n    \"callId\": \"pm-review\",\n    \"agentId\": \"postman-demo\",\n    \"timestamp\": \"2026-12-05T10:00:00Z\",\n    \"transcript\": [\n      {\n        \"speaker\": \"CUSTOMER\",\n        \"text\": \"Could you waive my processing fees?\"\n      },\n      {\n        \"speaker\": \"AGENT\",\n        \"text\": \"I might be able to arrange that.\"\n      }\n    ]\n  }\n]",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP response\", () => pm.expect(pm.response.code).to.be.oneOf([202]));",
+              "if (pm.response.code === 202) pm.collectionVariables.set(\"batchId\", pm.response.json().batchId);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Upload JSON dataset",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/audit/upload",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "audit",
+            "upload"
+          ]
+        },
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "data/sample-calls.json"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP response\", () => pm.expect(pm.response.code).to.be.oneOf([202]));",
+              "if (pm.response.code === 202) pm.collectionVariables.set(\"batchId\", pm.response.json().batchId);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Upload CSV dataset",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/audit/upload",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "audit",
+            "upload"
+          ]
+        },
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "data/sample-upload.csv"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP response\", () => pm.expect(pm.response.code).to.be.oneOf([202]));",
+              "if (pm.response.code === 202) pm.collectionVariables.set(\"batchId\", pm.response.json().batchId);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Batch progress",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/audit/batch/{{batchId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "audit",
+            "batch",
+            "{{batchId}}"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP response\", () => pm.expect(pm.response.code).to.be.oneOf([200]));",
+              "pm.test(\"Progress is bounded\", () => pm.expect(pm.response.json().progressPercentage).to.be.within(0, 100));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Paginated batch results",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/audit/batch/{{batchId}}/results?page=0&size=10",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "audit",
+            "batch",
+            "{{batchId}}",
+            "results"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "0"
+            },
+            {
+              "key": "size",
+              "value": "10"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP response\", () => pm.expect(pm.response.code).to.be.oneOf([200]));",
+              "pm.test(\"Page is bounded\", () => pm.expect(pm.response.json().items.length).to.be.at.most(10));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Latest benchmark",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/benchmarks/latest",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "benchmarks",
+            "latest"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP response\", () => pm.expect(pm.response.code).to.be.oneOf([200, 404]));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Benchmark history",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/benchmarks",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "benchmarks"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP response\", () => pm.expect(pm.response.code).to.be.oneOf([200]));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Latest evaluation",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/evaluation/latest",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "evaluation",
+            "latest"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP response\", () => pm.expect(pm.response.code).to.be.oneOf([200, 404]));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Latest invariant verification",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/invariants/status",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "invariants",
+            "status"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP response\", () => pm.expect(pm.response.code).to.be.oneOf([200, 404]));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "policyRevision" : "7edbad69eadbafac040f818d596c2a5c656a98e476fcba444676242f25959cc9",
+  "benchmark" : {
+    "timestamp" : "2026-12-05T16:28:11.207214900Z",
+    "javaVersion" : "21.0.9+10-LTS",
+    "jvm" : "OpenJDK 64-Bit Server VM",
+    "jvmArguments" : [ "-Xmx512m" ],
+    "os" : "Windows 11",
+    "osVersion" : "10.0",
+    "architecture" : "amd64",
+    "processors" : 16,
+    "maxJvmHeapBytes" : 536870912,
+    "workers" : 4,
+    "queueCapacity" : 16,
+    "chunkSize" : 20,
+    "seed" : 20261205,
+    "unsafePercent" : 35,
+    "warmupCallsPerMode" : 500,
+    "results" : [ {
+      "calls" : 100,
+      "trial" : 1,
+      "sequential" : {
+        "accepted" : 100,
+        "completed" : 100,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 14.5862,
+        "generationMillis" : 0.1041,
+        "callsPerSecond" : 6855.795203685676,
+        "maxSampledHeapBytes" : 62365872,
+        "serviceLatency" : {
+          "meanMillis" : 0.144942,
+          "p50Millis" : 0.1286,
+          "p95Millis" : 0.2659,
+          "p99Millis" : 0.2967
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.144964,
+          "p50Millis" : 0.1286,
+          "p95Millis" : 0.2659,
+          "p99Millis" : 0.2967
+        }
+      },
+      "parallel" : {
+        "accepted" : 100,
+        "completed" : 100,
+        "failed" : 0,
+        "rejected" : 0,
+        "durationMillis" : 8.1406,
+        "generationMillis" : 0.1264,
+        "callsPerSecond" : 12284.106822592928,
+        "maxSampledHeapBytes" : 65316112,
+        "serviceLatency" : {
+          "meanMillis" : 0.291534,
+          "p50Millis" : 0.192,
+          "p95Millis" : 0.426,
+          "p99Millis" : 2.4792
+        },
+        "endToEndLatency" : {
+          "meanMillis" : 0.850166,
+          "p50Millis" : 0.5209,
+          "p95Millis" : 3.0943,
+          "p99Millis" : 3.3458
+        }
+      },
+      "speedup" : 1.7917843893570495
+    } ]
+  }
+}

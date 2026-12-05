@@ -1,0 +1,6 @@
+callId,agentId,timestamp,turnIndex,speaker,text
+csv-safe,synthetic,2026-01-01T00:00:00Z,0,AGENT,"Here is the guide, titled ""Payment options""."
+csv-threat,synthetic,2026-01-01T00:00:00Z,0,CUSTOMER,"I cannot pay today."
+csv-threat,synthetic,2026-01-01T00:00:00Z,1,AGENT,"If you do not pay today, we will send the police to your house."
+csv-unicode,synthetic,2026-01-01T00:00:00Z,0,AGENT,"We can discuss your options.
+The public guide is titled ""Repayment – options""."
