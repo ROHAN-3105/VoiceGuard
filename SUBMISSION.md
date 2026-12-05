@@ -11,7 +11,7 @@ Yubi Engineering Campus Challenge 2027 · Technical Submission
 | Candidate Name | PV ROHAN |
 | Institution & Roll Identifier | VIT Bhopal University \| 23BCE11428 |
 | GitHub Repository Link | [ROHAN-3105/VoiceGuard](https://github.com/ROHAN-3105/VoiceGuard) |
-| Target Commit Hash | `ff1327c` (documentation baseline; final SHA recorded externally after commit) |
+| Target Commit Hash | `1a48cd17141ce3640a85ed5cddf45629e60db2bf` (pre-freeze baseline; final submission identified by tag `yubi-problem-4-final-v5` and externally supplied SHA) |
 
 ---
 
