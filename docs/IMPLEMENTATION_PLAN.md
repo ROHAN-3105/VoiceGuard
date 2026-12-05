@@ -21,7 +21,7 @@ On 5 December 2026, the pinned Maven Wrapper completed an offline `clean verify`
 
 On 5 December 2026, the final Java 21 build passed 58 tests. The cached PowerShell build-to-sample command finished in 26.0 seconds. The standalone runner processed 950 labelled calls with zero audit errors, and rejected a malformed synthetic evaluation transcript with exit code 1. The two 100,000-call trials per mode completed without rejected or failed calls.
 
-Live HTTP verification confirmed the original critical POL-001 finding, a three-call batch with one rejected duplicate, stable pagination, both multipart formats, and availability of measured reports. The Postman collection was validated as JSON. Live checks were made separately with PowerShell HTTP requests. See the [verified Java baseline results](../README.md#verified-java-baseline-results).
+Live HTTP verification confirmed the original critical POL-001 finding, a three-call batch with one rejected duplicate, stable pagination, both multipart formats, and availability of measured reports. The Postman collection was validated as JSON. Live checks were made separately with PowerShell HTTP requests. See the [historical Java baseline results](EVALUATION.md#historical-java-baseline-results).
 
 ## Phase 5 verification
 
@@ -35,7 +35,7 @@ All 96 tests passed under Java 21.0.9. The isolated MySQL 8.4.13 test exercised 
 
 ## Phase 7 verification
 
-The pinned frontend built successfully. Nine component and client tests passed. Two Playwright tests in headless Edge exercised the dashboard and audit workflows against the existing Spring Boot application, with fresh H2 data and an unreachable local inference origin. No backend implementation changes were needed. [Frontend setup and test commands](../README.md#run-the-react-dashboard)
+The pinned frontend built successfully. Nine component and client tests passed. Two Playwright tests in headless Edge exercised the dashboard and audit workflows against the existing Spring Boot application, with fresh H2 data and an unreachable local inference origin. No backend implementation changes were needed. [Frontend setup and test commands](OPERATIONS.md#run-the-react-dashboard)
 
 ## Phase 8 verification
 
